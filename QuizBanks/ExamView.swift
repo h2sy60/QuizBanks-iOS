@@ -48,7 +48,7 @@ struct ExamView: View {
                     EmptyStateView(icon: "timer", title: "暂无题库")
                 }
             }
-            .background(Color(.systemGroupedBackground))
+            .background(Color.white)
             .navigationTitle("模拟考试")
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) { BankSwitcherMenu() }
@@ -138,7 +138,7 @@ struct ExamView: View {
                     }
                 }
             }
-            .padding(16)
+            .padding(Layout.pagePadding)
         }
     }
 
@@ -172,16 +172,16 @@ struct ExamView: View {
                                     .font(.headline)
                                 ForEach(Array(group.questions.enumerated()),
                                         id: \.element.id) { idx, question in
-                                    Card {
-                                        VStack(alignment: .leading, spacing: 12) {
-                                            Text("第 \(idx + 1) 题")
-                                                .font(.caption).foregroundStyle(.secondary)
-                                            QuestionStemView(bank: bank, question: question)
-                                            AnswerInputView(
-                                                question: question,
-                                                answer: answerBinding(question.id))
-                                        }
+                                    VStack(alignment: .leading, spacing: 12) {
+                                        Text("第 \(idx + 1) 题")
+                                            .font(.caption).foregroundStyle(.secondary)
+                                        QuestionStemView(bank: bank, question: question)
+                                        AnswerInputView(
+                                            question: question,
+                                            answer: answerBinding(question.id))
                                     }
+                                    .padding(.vertical, 6)
+                                    Divider()
                                 }
                             }
                         }
@@ -189,7 +189,7 @@ struct ExamView: View {
                             .buttonStyle(.glassProminent)
                             .padding(.bottom, 20)
                     }
-                    .padding(16)
+                    .padding(Layout.pagePadding)
                 }
             }
         }
@@ -228,7 +228,7 @@ struct ExamView: View {
                     resultRow(bank: bank, result: result)
                 }
             }
-            .padding(16)
+            .padding(Layout.pagePadding)
         }
     }
 

@@ -9,6 +9,7 @@ struct QuizBanksApp: App {
             ContentView()
                 .environmentObject(store)
                 .tint(Color(red: 0.10, green: 0.38, blue: 0.95))
+                .preferredColorScheme(.light)
         }
     }
 }

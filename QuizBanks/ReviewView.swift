@@ -21,7 +21,7 @@ struct ReviewView: View {
                     EmptyStateView(icon: "bookmark", title: "暂无题库")
                 }
             }
-            .background(Color(.systemGroupedBackground))
+            .background(Color.white)
             .navigationTitle("错题收藏")
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) { BankSwitcherMenu() }
@@ -46,7 +46,7 @@ struct ReviewView: View {
                 Text("笔记 \(noted.count)").tag(2)
             }
             .pickerStyle(.segmented)
-            .padding(16)
+            .padding(Layout.pagePadding)
 
             let list = tab == 0 ? wrong : (tab == 1 ? marked : noted)
             if list.isEmpty {
@@ -108,7 +108,7 @@ struct ReviewView: View {
                             }
                         }
                     }
-                    .padding(16)
+                    .padding(Layout.pagePadding)
                 }
             }
         }

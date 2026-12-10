@@ -1,15 +1,24 @@
 import SwiftUI
 
-/// Solid white content card (Liquid Glass is reserved for navigation /
-/// control layers: tab bar, toolbars, floating buttons).
+/// Shared layout constants: one spacing / corner-radius scale everywhere.
+enum Layout {
+    static let pagePadding: CGFloat = 20
+    static let sectionSpacing: CGFloat = 20
+    static let cornerRadius: CGFloat = 14
+}
+
+/// Flat content surface (no shadow stack). Liquid Glass is reserved for
+/// navigation / control layers: tab bar, toolbars, bottom main buttons.
 struct Card<Content: View>: View {
     @ViewBuilder var content: Content
     var body: some View {
         content
             .padding(16)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(Color.white, in: RoundedRectangle(cornerRadius: 16))
-            .shadow(color: .black.opacity(0.05), radius: 6, y: 2)
+            .background(Color.black.opacity(0.035),
+                        in: RoundedRectangle(cornerRadius: Layout.cornerRadius))
+            .overlay(RoundedRectangle(cornerRadius: Layout.cornerRadius)
+                .stroke(Color.black.opacity(0.06)))
     }
 }
 
@@ -23,10 +32,10 @@ struct Chip: View {
                 .font(.subheadline)
                 .padding(.horizontal, 12)
                 .padding(.vertical, 7)
-                .background(selected ? Color.accentColor : Color.white,
+                .background(selected ? Color.accentColor
+                                     : Color.black.opacity(0.05),
                             in: Capsule())
                 .foregroundStyle(selected ? Color.white : Color.primary)
-                .overlay(Capsule().stroke(Color.black.opacity(0.08)))
         }
         .buttonStyle(.plain)
     }

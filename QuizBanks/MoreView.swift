@@ -110,9 +110,9 @@ struct SearchView: View {
                     }
                 }
             }
-            .padding(16)
+            .padding(Layout.pagePadding)
         }
-        .background(Color(.systemGroupedBackground))
+        .background(Color.white)
         .navigationTitle("题库速查")
         .searchable(text: $query, prompt: "搜索题干、选项或答案")
     }
@@ -174,9 +174,9 @@ struct TimelineView: View {
                     }
                 }
             }
-            .padding(16)
+            .padding(Layout.pagePadding)
         }
-        .background(Color(.systemGroupedBackground))
+        .background(Color.white)
         .navigationTitle("历史时间轴")
     }
 }
@@ -227,9 +227,9 @@ struct StatsView: View {
                     }
                 }
             }
-            .padding(16)
+            .padding(Layout.pagePadding)
         }
-        .background(Color(.systemGroupedBackground))
+        .background(Color.white)
         .navigationTitle("掌握度统计")
     }
 
@@ -330,7 +330,7 @@ struct ImportFormatView: View {
                     .textSelection(.enabled)
                     .padding(12)
                     .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(Color.white, in: RoundedRectangle(cornerRadius: 12))
+                    .background(Color.black.opacity(0.04), in: RoundedRectangle(cornerRadius: 12))
                 Text("字段说明")
                     .font(.headline)
                 Text("""
@@ -343,9 +343,9 @@ struct ImportFormatView: View {
                 """)
                 .font(.subheadline)
             }
-            .padding(16)
+            .padding(Layout.pagePadding)
         }
-        .background(Color(.systemGroupedBackground))
+        .background(Color.white)
         .navigationTitle("导入题库格式说明")
     }
 

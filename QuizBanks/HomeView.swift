@@ -1,7 +1,8 @@
 import SwiftUI
 import UniformTypeIdentifiers
 
-/// Home: bank list with one-tap switching + current-bank overview.
+/// Home: current bank as one large card, other banks as compact rows
+/// (tap a row to switch), import as a secondary entry at the bottom.
 struct HomeView: View {
     @EnvironmentObject private var store: Store
     var goPractice: () -> Void
@@ -13,28 +14,48 @@ struct HomeView: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                VStack(spacing: 14) {
+                VStack(alignment: .leading, spacing: Layout.sectionSpacing) {
                     if let error = store.loadError {
-                        Card { Label(error, systemImage: "exclamationmark.triangle")
-                            .foregroundStyle(.red) }
+                        Label(error, systemImage: "exclamationmark.triangle")
+                            .foregroundStyle(.red)
+                            .font(.subheadline)
                     }
-                    ForEach(store.banks) { bank in
-                        bankCard(bank)
+                    if let current = store.bank {
+                        currentBankCard(current)
                     }
-                    Button {
-                        importing = true
-                    } label: {
-                        Label("导入自定义题库 JSON", systemImage: "square.and.arrow.down")
-                            .frame(maxWidth: .infinity)
-                            .padding(.vertical, 6)
+                    let others = store.banks.filter { $0.id != store.currentBankId }
+                    if !others.isEmpty {
+                        VStack(alignment: .leading, spacing: 0) {
+                            Text("切换题库")
+                                .font(.subheadline.weight(.semibold))
+                                .foregroundStyle(.secondary)
+                                .padding(.bottom, 4)
+                            ForEach(others) { bank in
+                                bankRow(bank)
+                                if bank.id != others.last?.id {
+                                    Divider()
+                                }
+                            }
+                        }
                     }
-                    .buttonStyle(.glass)
-                    Text("导入格式见「更多 → 导入格式说明」；导入后题库会出现在列表中，可随时切换，进度独立保存。")
-                        .font(.caption).foregroundStyle(.secondary)
+                    VStack(alignment: .leading, spacing: 6) {
+                        Button {
+                            importing = true
+                        } label: {
+                            Label("导入自定义题库 JSON",
+                                  systemImage: "square.and.arrow.down")
+                                .font(.subheadline)
+                        }
+                        .buttonStyle(.plain)
+                        .foregroundStyle(Color.accentColor)
+                        Text("导入格式见「更多 → 导入格式说明」；导入后出现在题库列表，可随时切换，进度独立保存。")
+                            .font(.caption).foregroundStyle(.secondary)
+                    }
+                    .padding(.top, 4)
                 }
-                .padding(16)
+                .padding(Layout.pagePadding)
             }
-            .background(Color(.systemGroupedBackground))
+            .background(Color.white)
             .navigationTitle("题海拾光")
             .fileImporter(isPresented: $importing,
                           allowedContentTypes: [.json]) { result in
@@ -59,57 +80,81 @@ struct HomeView: View {
         }
     }
 
-    private func bankCard(_ bank: Bank) -> some View {
+    private func currentBankCard(_ bank: Bank) -> some View {
         let state = store.state(for: bank.id)
         let done = state.progress.count
         let correct = state.progress.values.count { $0.status == .correct }
-        let isCurrent = bank.id == store.currentBankId
-        return Card {
-            VStack(alignment: .leading, spacing: 10) {
-                HStack(alignment: .top) {
-                    VStack(alignment: .leading, spacing: 4) {
-                        Text(bank.title).font(.headline)
-                        Text(bank.subtitle.isEmpty
-                             ? "\(bank.questions.count) 题" : bank.subtitle)
-                            .font(.subheadline).foregroundStyle(.secondary)
-                    }
-                    Spacer()
-                    if isCurrent {
-                        TagLabel(text: "当前题库", color: .accentColor)
-                    }
-                    if store.customBankIds.contains(bank.id) {
-                        Button(role: .destructive) { bankToDelete = bank } label: {
-                            Image(systemName: "trash")
-                        }
-                        .buttonStyle(.plain)
-                        .foregroundStyle(.red)
-                    }
+        return VStack(alignment: .leading, spacing: 12) {
+            HStack(alignment: .firstTextBaseline) {
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(bank.title).font(.title3.weight(.semibold))
+                    Text(bank.subtitle.isEmpty
+                         ? "\(bank.questions.count) 题" : bank.subtitle)
+                        .font(.subheadline).foregroundStyle(.secondary)
                 }
-                HStack(spacing: 6) {
-                    ForEach(bank.typeCounts) { entry in
-                        TagLabel(text: "\(entry.type.label) \(entry.count)")
-                    }
-                }
-                ProgressView(value: Double(done),
-                             total: Double(max(1, bank.questions.count)))
-                HStack {
-                    Text("已做 \(done)/\(bank.questions.count) · 答对 \(correct) · 错题 \(state.wrongBook.count) · 收藏 \(state.bookmarks.count)")
-                        .font(.caption).foregroundStyle(.secondary)
-                    Spacer()
-                    if isCurrent {
-                        Button("开始刷题", action: goPractice)
-                            .buttonStyle(.glassProminent)
-                        Button("模拟考试", action: goExam)
-                            .buttonStyle(.glass)
-                    } else {
-                        Button("切换到此题库") { store.switchBank(to: bank.id) }
-                            .buttonStyle(.glassProminent)
-                    }
+                Spacer()
+                TagLabel(text: "当前题库", color: .accentColor)
+                if store.customBankIds.contains(bank.id) {
+                    deleteButton(bank)
                 }
             }
+            ProgressView(value: Double(done),
+                         total: Double(max(1, bank.questions.count)))
+            Text("已做 \(done)/\(bank.questions.count) · 答对 \(correct) · 错题 \(state.wrongBook.count) · 收藏 \(state.bookmarks.count)")
+                .font(.caption).foregroundStyle(.secondary)
+            HStack(spacing: 12) {
+                Button(action: goPractice) {
+                    Text("开始刷题").frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.glassProminent)
+                Button(action: goExam) {
+                    Text("模拟考试").frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.glass)
+            }
         }
-        .overlay(RoundedRectangle(cornerRadius: 16)
-            .stroke(isCurrent ? Color.accentColor : Color.clear, lineWidth: 1.5))
+        .padding(16)
+        .background(Color.black.opacity(0.035),
+                    in: RoundedRectangle(cornerRadius: Layout.cornerRadius))
+        .overlay(RoundedRectangle(cornerRadius: Layout.cornerRadius)
+            .stroke(Color.accentColor.opacity(0.45), lineWidth: 1.2))
+    }
+
+    private func bankRow(_ bank: Bank) -> some View {
+        let state = store.state(for: bank.id)
+        let done = state.progress.count
+        return HStack(spacing: 12) {
+            Button {
+                store.switchBank(to: bank.id)
+            } label: {
+                HStack(spacing: 12) {
+                    VStack(alignment: .leading, spacing: 3) {
+                        Text(bank.title).font(.body.weight(.medium))
+                            .foregroundStyle(Color.primary)
+                        Text("\(bank.questions.count) 题 · 已做 \(done) · 错题 \(state.wrongBook.count)")
+                            .font(.caption).foregroundStyle(.secondary)
+                    }
+                    Spacer()
+                    Image(systemName: "chevron.right")
+                        .font(.caption.weight(.semibold))
+                        .foregroundStyle(.tertiary)
+                }
+                .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            if store.customBankIds.contains(bank.id) {
+                deleteButton(bank)
+            }
+        }
+        .padding(.vertical, 12)
+    }
+
+    private func deleteButton(_ bank: Bank) -> some View {
+        Button(role: .destructive) { bankToDelete = bank } label: {
+            Image(systemName: "trash")
+        }
+        .buttonStyle(.plain)
+        .foregroundStyle(.red)
     }
 
     private func handleImport(_ result: Result<URL, Error>) {

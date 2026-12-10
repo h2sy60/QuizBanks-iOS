@@ -12,7 +12,7 @@ struct AnswerInputView: View {
     var onPick: (() -> Void)? = nil
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 10) {
+        VStack(alignment: .leading, spacing: 12) {
             switch question.type {
             case .single, .multi:
                 ForEach(question.options) { option in
@@ -43,7 +43,7 @@ struct AnswerInputView: View {
                 TextEditor(text: $answer.text)
                     .frame(minHeight: 130)
                     .padding(6)
-                    .background(Color(.secondarySystemBackground),
+                    .background(Color.black.opacity(0.04),
                                 in: RoundedRectangle(cornerRadius: 10))
                     .disabled(!interactive)
                     .overlay(alignment: .topLeading) {
@@ -70,8 +70,8 @@ struct AnswerInputView: View {
     private func optionRow(_ option: QuestionOption) -> some View {
         let selected = answer.keys.contains(option.key)
         let isCorrect = question.answerKeys.contains(option.key)
-        var border = Color.black.opacity(0.10)
-        var background = Color.white
+        var border = Color.black.opacity(0.08)
+        var background = Color.black.opacity(0.03)
         if revealed {
             if isCorrect {
                 border = .green; background = Color.green.opacity(0.10)
@@ -92,10 +92,10 @@ struct AnswerInputView: View {
                 answer.keys.append(option.key)
             }
         } label: {
-            HStack(alignment: .top, spacing: 10) {
+            HStack(alignment: .top, spacing: 12) {
                 Text(option.key)
                     .font(.subheadline.weight(.semibold))
-                    .frame(width: 26, height: 26)
+                    .frame(width: 28, height: 28)
                     .background(selected || (revealed && isCorrect)
                                 ? Color.accentColor : Color(.secondarySystemBackground),
                                 in: Circle())
@@ -112,9 +112,12 @@ struct AnswerInputView: View {
                     Image(systemName: "xmark.circle.fill").foregroundStyle(.red)
                 }
             }
-            .padding(12)
-            .background(background, in: RoundedRectangle(cornerRadius: 12))
-            .overlay(RoundedRectangle(cornerRadius: 12).stroke(border, lineWidth: 1.2))
+            .padding(.horizontal, 14)
+            .padding(.vertical, 15)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(background, in: RoundedRectangle(cornerRadius: Layout.cornerRadius))
+            .overlay(RoundedRectangle(cornerRadius: Layout.cornerRadius).stroke(border, lineWidth: 1.2))
+            .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
     }
@@ -122,8 +125,8 @@ struct AnswerInputView: View {
     private func tfButton(title: String, value: Bool) -> some View {
         let selected = answer.boolValue == value
         let isCorrect = question.answerBool == value
-        var border = Color.black.opacity(0.10)
-        var background = Color.white
+        var border = Color.black.opacity(0.08)
+        var background = Color.black.opacity(0.03)
         if revealed {
             if isCorrect { border = .green; background = Color.green.opacity(0.10) }
             else if selected { border = .red; background = Color.red.opacity(0.10) }
@@ -138,9 +141,9 @@ struct AnswerInputView: View {
             Text(title)
                 .font(.body.weight(.medium))
                 .frame(maxWidth: .infinity)
-                .padding(.vertical, 14)
-                .background(background, in: RoundedRectangle(cornerRadius: 12))
-                .overlay(RoundedRectangle(cornerRadius: 12).stroke(border, lineWidth: 1.2))
+                .padding(.vertical, 16)
+                .background(background, in: RoundedRectangle(cornerRadius: Layout.cornerRadius))
+                .overlay(RoundedRectangle(cornerRadius: Layout.cornerRadius).stroke(border, lineWidth: 1.2))
                 .foregroundStyle(Color.primary)
         }
         .buttonStyle(.plain)
@@ -154,8 +157,9 @@ struct QuestionStemView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             HStack(spacing: 6) {
-                TagLabel(text: question.type.label, color: .accentColor)
-                TagLabel(text: question.topic)
+                Text("\(question.type.label) · \(question.topic)")
+                    .font(.caption).foregroundStyle(.secondary)
+                    .lineLimit(1)
                 Spacer()
                 Text("#\(question.id)").font(.caption).foregroundStyle(.tertiary)
             }
