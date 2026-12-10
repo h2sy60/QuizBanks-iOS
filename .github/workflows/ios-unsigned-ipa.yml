@@ -1,0 +1,97 @@
+name: iOS unsigned IPA
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'QuizBanks/**'
+      - 'QuizBanks.xcodeproj/**'
+      - 'scripts/make_icon.py'
+      - 'assets/app-icon.jpg.b64'
+      - 'scripts/validate_data.py'
+      - '.github/workflows/ios-unsigned-ipa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  build:
+    runs-on: macos-26
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Select Xcode 26
+        run: |
+          ls /Applications/ | grep -i xcode || true
+          if [ -d "/Applications/Xcode_26.app" ]; then sudo xcode-select -s /Applications/Xcode_26.app; fi
+          xcodebuild -version
+          swift --version
+
+      - name: Validate bank data
+        run: python3 scripts/validate_data.py
+
+      - name: Generate app icon
+        run: python3 scripts/make_icon.py
+
+      - name: Build (unsigned)
+        run: |
+          xcodebuild -project QuizBanks.xcodeproj \
+            -target QuizBanks \
+            -configuration Release \
+            -sdk iphoneos \
+            CONFIGURATION_BUILD_DIR="$PWD/build/Products" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: Verify app identity and bundled banks
+        run: |
+          APP="build/Products/QuizBanks.app"
+          test -d "$APP" || { echo "app not found at $APP"; find build -name "*.app" -type d; exit 1; }
+          test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$APP/Info.plist")" = "com.h2sy60.quizbanks"
+          test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleDisplayName' "$APP/Info.plist")" = "题海拾光"
+          test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' "$APP/Info.plist")" = "1.0.0"
+          test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleVersion' "$APP/Info.plist")" = "1"
+          for bank in bank-solid-waste bank-env-chemistry bank-modern-history; do
+            test -f "$APP/$bank.json" || { echo "$bank.json missing from app bundle"; exit 1; }
+          done
+          python3 - "$APP" << 'PY'
+          import json, sys
+          from pathlib import Path
+          app = Path(sys.argv[1])
+          expected = {"bank-solid-waste": (409, 4), "bank-env-chemistry": (103, 14),
+                      "bank-modern-history": (211, 0)}
+          for name, (count, images) in expected.items():
+              bank = json.loads((app / f"{name}.json").read_text(encoding="utf-8"))
+              assert len(bank["questions"]) == count, (name, len(bank["questions"]))
+              assert len(bank["images"]) == images, (name, len(bank["images"]))
+              print(name, count, "questions,", images, "images OK")
+          PY
+
+      - name: Package unsigned IPA
+        run: |
+          APP="build/Products/QuizBanks.app"
+          rm -rf Payload
+          mkdir -p Payload
+          cp -R "$APP" Payload/
+          zip -r QuizBanks-unsigned.ipa Payload
+          ls -lh QuizBanks-unsigned.ipa
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v6
+        with:
+          name: QuizBanks-unsigned-ipa
+          path: QuizBanks-unsigned.ipa
+          retention-days: 90
+
+      - name: Delete previous workflow runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${{ github.repository }}/actions/runs?per_page=100" --jq '.workflow_runs[] | select(.id != ${{ github.run_id }}) | .id' | while read -r id; do
+            gh api -X DELETE "repos/${{ github.repository }}/actions/runs/$id" || true
+          done
