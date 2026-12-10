@@ -1,0 +1,6821 @@
+{
+ "schemaVersion": 1,
+ "id": "modern-history",
+ "title": "中国近现代史纲要",
+ "subtitle": "211 题 · 4 个历史时期 · 时间轴",
+ "topics": [
+  "旧民主主义革命 (1840–1919)",
+  "新民主主义革命 (1919–1949)",
+  "社会主义革命与建设 (1949–1978)",
+  "改革开放与新时代 (1978–至今)"
+ ],
+ "examPlans": [
+  {
+   "id": "mock",
+   "title": "80 题全真模拟",
+   "minutes": 60,
+   "totalScore": 100,
+   "sections": [
+    {
+     "id": "single",
+     "label": "单选题",
+     "type": "single",
+     "count": 40,
+     "pointsEach": 1
+    },
+    {
+     "id": "multi",
+     "label": "多选题",
+     "type": "multi",
+     "count": 20,
+     "pointsEach": 2
+    },
+    {
+     "id": "tf",
+     "label": "判断题",
+     "type": "tf",
+     "count": 20,
+     "pointsEach": 1
+    }
+   ]
+  },
+  {
+   "id": "quick",
+   "title": "极速 20 题小测",
+   "minutes": 15,
+   "totalScore": 100,
+   "sections": [
+    {
+     "id": "single",
+     "label": "单选题",
+     "type": "single",
+     "count": 10,
+     "pointsEach": 4
+    },
+    {
+     "id": "multi",
+     "label": "多选题",
+     "type": "multi",
+     "count": 5,
+     "pointsEach": 8
+    },
+    {
+     "id": "tf",
+     "label": "判断题",
+     "type": "tf",
+     "count": 5,
+     "pointsEach": 4
+    }
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1640,
+   "month": 0,
+   "qId": 182,
+   "era": "旧民主主义革命 (1840–1919)",
+   "type": "tf",
+   "title": "1640 年的英国资产阶级革命标志着世界历史开始进入资本主义时代。",
+   "answerText": ""
+  },
+  {
+   "year": 1840,
+   "month": 0,
+   "qId": 13,
+   "era": "旧民主主义革命 (1840–1919)",
+   "type": "multi",
+   "title": "1840 年鸦片战争以来，西方列强对中国进行政治控制的主要手段有（ ）。",
+   "answerText": "控制中国的内政外交；扶持收买代理人；镇压中国人民的反抗"
+  },
+  {
+   "year": 1841,
+   "month": 0,
+   "qId": 154,
+   "era": "旧民主主义革命 (1840–1919)",
+   "type": "tf",
+   "title": "1841 年三元里人民的抗英斗争，是中国近代史上中国人民第一次大规模的反侵略武装斗争，显示了中国人民不甘屈服和敢于斗争的英雄气概。",
+   "answerText": ""
+  },
+  {
+   "year": 1843,
+   "month": 0,
+   "qId": 55,
+   "era": "旧民主主义革命 (1840–1919)",
+   "type": "single",
+   "title": "1843 年，洪秀全、冯云山创立（ ）。",
+   "answerText": "拜上帝教"
+  },
+  {
+   "year": 1894,
+   "month": 0,
+   "qId": 9,
+   "era": "旧民主主义革命 (1840–1919)",
+   "type": "multi",
+   "title": "1894 年，孙中山组织兴中会，该团体提出的革命纲领主要包括（ ）。",
+   "answerText": "创立合众政府；恢复中国；驱除鞑虏"
+  },
+  {
+   "year": 1894,
+   "month": 0,
+   "qId": 209,
+   "era": "旧民主主义革命 (1840–1919)",
+   "type": "tf",
+   "title": "1894 年，孙中山在美国的檀香山创立了中国第一个革命团体是兴中会。",
+   "answerText": ""
+  },
+  {
+   "year": 1898,
+   "month": 6,
+   "qId": 87,
+   "era": "旧民主主义革命 (1840–1919)",
+   "type": "single",
+   "title": "1898 年 6 月 11 日，在维新派的推动和策划下颁布“明定国是”谕旨、宣布开始变法的皇帝是 （ ）。",
+   "answerText": "光绪皇帝"
+  },
+  {
+   "year": 1904,
+   "month": 0,
+   "qId": 197,
+   "era": "旧民主主义革命 (1840–1919)",
+   "type": "tf",
+   "title": "1904 年，孙中山指出只有推翻清政府，建立“中华民国”，才能真正解决中国问题的文章是《中国问题的真解决》。",
+   "answerText": ""
+  },
+  {
+   "year": 1906,
+   "month": 0,
+   "qId": 86,
+   "era": "旧民主主义革命 (1840–1919)",
+   "type": "single",
+   "title": "清政府于 1906 年宣布“预备仿行宪政”，并于 1908 年颁布了（ ）",
+   "answerText": "《钦定宪法大纲》"
+  },
+  {
+   "year": 1911,
+   "month": 0,
+   "qId": 101,
+   "era": "旧民主主义革命 (1840–1919)",
+   "type": "single",
+   "title": "1911 年爆发的保路风潮中，反应最激烈的省份是（ ）。",
+   "answerText": "四川"
+  },
+  {
+   "year": 1919,
+   "month": 0,
+   "qId": 89,
+   "era": "旧民主主义革命 (1840–1919)",
+   "type": "single",
+   "title": "1840-1919 年间，中国历次反侵略战争失败的根本原因是（ ）。",
+   "answerText": "社会制度的腐败"
+  },
+  {
+   "year": 1921,
+   "month": 0,
+   "qId": 124,
+   "era": "社会主义革命与建设 (1949–1978)",
+   "type": "single",
+   "title": "在 1921 年中国共产党诞生至 1949 年新中国成立以前的时期，中国存在着三种主要的政治力量。其中，作为中间势力、民主革命力量之一的是（ ）。",
+   "answerText": "民族资产阶级"
+  },
+  {
+   "year": 1927,
+   "month": 0,
+   "qId": 110,
+   "era": "新民主主义革命 (1919–1949)",
+   "type": "single",
+   "title": "1927 年国民党在全国建立的统治是代表（ ）的一党专政和军事独裁统治。",
+   "answerText": "中国地主阶级、买办性的大资产阶级利益"
+  },
+  {
+   "year": 1927,
+   "month": 0,
+   "qId": 141,
+   "era": "新民主主义革命 (1919–1949)",
+   "type": "single",
+   "title": "1927 年，蒋介石在上海制造了捕杀共产党员和革命群众的（ ）。",
+   "answerText": "四一二政变"
+  },
+  {
+   "year": 1927,
+   "month": 7,
+   "qId": 28,
+   "era": "新民主主义革命 (1919–1949)",
+   "type": "multi",
+   "title": "从 1927 年 7 月大革命失败到 1935 年 1 月遵义会议召开，“左”倾错误先后三次在党中央的领导机关取得了统治地位。它们是（ ）。",
+   "answerText": "瞿秋白的“左”倾盲动主义；李立三的“左”倾冒险主义；王明的“左”倾教条主义"
+  },
+  {
+   "year": 1927,
+   "month": 9,
+   "qId": 146,
+   "era": "新民主主义革命 (1919–1949)",
+   "type": "tf",
+   "title": "1927 年 9 月 9 日，毛泽东等领导的湘赣边界秋收起义爆发。起义军公开打出了“工农革命军”的旗帜。",
+   "answerText": ""
+  },
+  {
+   "year": 1928,
+   "month": 0,
+   "qId": 5,
+   "era": "新民主主义革命 (1919–1949)",
+   "type": "multi",
+   "title": "1928 年至 1930 年毛泽东写的有关农村包围城市、武装夺取政权道路理论的文章是（ ）。",
+   "answerText": "《反对本本主义》；《中国的红色政权为什么能够存在?》；《星星之火，可以燎原》；《井冈山的斗争》"
+  },
+  {
+   "year": 1928,
+   "month": 12,
+   "qId": 38,
+   "era": "新民主主义革命 (1919–1949)",
+   "type": "single",
+   "title": "1928 年 12 月 29 日发出通告，宣布“遵守三民主义，服从国民政府，改易旗帜”的人是（ ）。",
+   "answerText": "张学良"
+  },
+  {
+   "year": 1929,
+   "month": 12,
+   "qId": 178,
+   "era": "新民主主义革命 (1919–1949)",
+   "type": "tf",
+   "title": "1929 年 12 月召开的红四军第九次代表大会（古田会议），确立了思想建党、政治建军的原则。",
+   "answerText": ""
+  },
+  {
+   "year": 1931,
+   "month": 11,
+   "qId": 98,
+   "era": "新民主主义革命 (1919–1949)",
+   "type": "single",
+   "title": "1931 年 11 月，中华苏维埃第一次全国代表大会在（ ）召开。",
+   "answerText": "江西瑞金"
+  },
+  {
+   "year": 1945,
+   "month": 8,
+   "qId": 78,
+   "era": "新民主主义革命 (1919–1949)",
+   "type": "single",
+   "title": "1945 年 8 月至 10 月，国共双方举行了确认和平建国基本方针的（ ）。",
+   "answerText": "重庆谈判"
+  },
+  {
+   "year": 1945,
+   "month": 10,
+   "qId": 201,
+   "era": "新民主主义革命 (1919–1949)",
+   "type": "tf",
+   "title": "1945 年 10 月，国共两党通过重庆谈判签署的文件是《政府与中共代表会谈纪要》。",
+   "answerText": ""
+  },
+  {
+   "year": 1947,
+   "month": 10,
+   "qId": 64,
+   "era": "新民主主义革命 (1919–1949)",
+   "type": "single",
+   "title": "1947 年 10 月，被国民党当局宣布“为非法团体”，明令对该组织及其成员的一切活动“严加取缔”的民主党派是（ ）。",
+   "answerText": "中国民主同盟"
+  },
+  {
+   "year": 1948,
+   "month": 4,
+   "qId": 33,
+   "era": "新民主主义革命 (1919–1949)",
+   "type": "multi",
+   "title": "1948 年 4 月 30 日，中共中央在纪念五一国际劳动节的口号中提出的主张包括（ ）。",
+   "answerText": "成立民主联合政府；召集人民代表大会；召开政治协商会议"
+  },
+  {
+   "year": 1949,
+   "month": 3,
+   "qId": 155,
+   "era": "新民主主义革命 (1919–1949)",
+   "type": "tf",
+   "title": "1949 年 3 月，中国共产党在河北省平山县西柏坡召开的重要会议是中共七届二中全会。",
+   "answerText": ""
+  },
+  {
+   "year": 1950,
+   "month": 6,
+   "qId": 120,
+   "era": "社会主义革命与建设 (1949–1978)",
+   "type": "single",
+   "title": "1950 年 6 月，中央人民政府颁布的土地法是（ ）。",
+   "answerText": "中华人民共和国土地改革法"
+  },
+  {
+   "year": 1951,
+   "month": 0,
+   "qId": 147,
+   "era": "社会主义革命与建设 (1949–1978)",
+   "type": "tf",
+   "title": "1951 年底至 1952 年初，中国共产党在党政机关工作人员中开展了“三反运动”。",
+   "answerText": ""
+  },
+  {
+   "year": 1953,
+   "month": 0,
+   "qId": 77,
+   "era": "社会主义革命与建设 (1949–1978)",
+   "type": "single",
+   "title": "1953 年中国共产党提出“一化三改”的过渡时期总路线，其中“一化”是指（ ）。",
+   "answerText": "社会主义工业化"
+  },
+  {
+   "year": 1956,
+   "month": 0,
+   "qId": 123,
+   "era": "社会主义革命与建设 (1949–1978)",
+   "type": "single",
+   "title": "1956 年社会主义改造基本完成。随着中国建立了社会主义基本政治制度，社会主义基本经济制度也建立起来。中国社会主义基本制度的建立，标志着（ ）。",
+   "answerText": "进入了全面建设社会主义的历史阶段"
+  },
+  {
+   "year": 1957,
+   "month": 0,
+   "qId": 116,
+   "era": "社会主义革命与建设 (1949–1978)",
+   "type": "single",
+   "title": "1957 年，毛泽东在扩大的最高国务会议上科学分析社会主义社会基本矛盾的著作是（ ）。",
+   "answerText": "《关于正确处理人民内部矛盾的问题》"
+  },
+  {
+   "year": 1964,
+   "month": 0,
+   "qId": 18,
+   "era": "社会主义革命与建设 (1949–1978)",
+   "type": "multi",
+   "title": "1964 年，周恩来提出“四个现代化”的奋斗目标。“四个现代化”指（ ）。",
+   "answerText": "现代农业；现代工业；现代国防；现代科学技术"
+  },
+  {
+   "year": 1976,
+   "month": 0,
+   "qId": 132,
+   "era": "社会主义革命与建设 (1949–1978)",
+   "type": "single",
+   "title": "1966—1976 年给党和国家带来了深重灾难的运动是（ ）。",
+   "answerText": "“文化大革命”"
+  },
+  {
+   "year": 1978,
+   "month": 12,
+   "qId": 129,
+   "era": "改革开放与新时代 (1978–至今)",
+   "type": "single",
+   "title": "1978 年 12 月 13 日，邓小平在中央工作会议闭幕会上发表讲话的题目是（ ）",
+   "answerText": "《解放思想，实事求是，团结一致向前看》"
+  },
+  {
+   "year": 1981,
+   "month": 6,
+   "qId": 80,
+   "era": "改革开放与新时代 (1978–至今)",
+   "type": "single",
+   "title": "1981 年 6 月，中共十一届六中全会通过《关于建国以来党的若干历史问题的决议》，标志着指导思想上拨乱反正的胜利完成，其核心问题是（ ）。",
+   "answerText": "科学地评价毛泽东的历史功过，确立毛泽东思想的历史地位"
+  },
+  {
+   "year": 1987,
+   "month": 10,
+   "qId": 103,
+   "era": "改革开放与新时代 (1978–至今)",
+   "type": "single",
+   "title": "1987 年 10 月，中国共产党第十三次全国代表大会提出的党在社会主义初级阶段的基本路线被概括为 （ ）",
+   "answerText": "“一个中心、两个基本点”"
+  },
+  {
+   "year": 2005,
+   "month": 3,
+   "qId": 62,
+   "era": "改革开放与新时代 (1978–至今)",
+   "type": "single",
+   "title": "2005 年 3 月 14 日，（ ）高票通过《反分裂国家法》。",
+   "answerText": "十届全国人大三次会议"
+  },
+  {
+   "year": 2014,
+   "month": 0,
+   "qId": 109,
+   "era": "改革开放与新时代 (1978–至今)",
+   "type": "single",
+   "title": "2014 年，习近平在（ ）上首次提出“总体国家安全观”必须坚持总体国家安全观，走出一条中国特色国家安全道路。",
+   "answerText": "十八届中央国家安全委员会第一次会议"
+  },
+  {
+   "year": 2017,
+   "month": 10,
+   "qId": 4,
+   "era": "改革开放与新时代 (1978–至今)",
+   "type": "multi",
+   "title": "2017 年 10 月，习近平提出“四个伟大”，即伟大斗争、（ ）。",
+   "answerText": "伟大梦想；伟大事业；伟大工程"
+  },
+  {
+   "year": 2018,
+   "month": 11,
+   "qId": 134,
+   "era": "改革开放与新时代 (1978–至今)",
+   "type": "single",
+   "title": "2018 年 11 月，首届中国国际进口博览会在（ ）举行。",
+   "answerText": "上海"
+  },
+  {
+   "year": 2025,
+   "month": 10,
+   "qId": 112,
+   "era": "改革开放与新时代 (1978–至今)",
+   "type": "single",
+   "title": "2025 年 10 月 24 日，十四届全国人大常委会第十八次会议表决通过决定，以法律形式将（ ）设立为台湾光复纪念日。",
+   "answerText": "10 月25日"
+  }
+ ],
+ "images": {},
+ "questions": [
+  {
+   "id": 1,
+   "origNum": 1,
+   "type": "multi",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "鸦片战争后，随着资本-帝国主义的入侵，中国社会发生的两个根本性变化是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "封建的中国逐步变成资本主义的中国"
+    },
+    {
+     "key": "B",
+     "text": "独立的中国逐步变成半殖民地的中国"
+    },
+    {
+     "key": "C",
+     "text": "落后的农业国变成近代的工业国"
+    },
+    {
+     "key": "D",
+     "text": "封建的中国逐步变成半封建的中国"
+    }
+   ],
+   "answerKeys": [
+    "B",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 2,
+   "origNum": 2,
+   "type": "multi",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "新中国成立初期，中国共产党面临的严峻的考验。主要是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "能不能经受住执政的考验"
+    },
+    {
+     "key": "B",
+     "text": "能不能保卫住人民胜利的成果，巩固新生的人民政权"
+    },
+    {
+     "key": "C",
+     "text": "能不能巩固民族独立，维护国家主权和安全"
+    },
+    {
+     "key": "D",
+     "text": "能不能战胜严重的经济困难，迅速恢复和发展国民经济"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 3,
+   "origNum": 3,
+   "type": "multi",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "19 世纪 70 至 80 年代，帝国主义列强掀起的“边疆危机”包括（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "俄国入侵新疆"
+    },
+    {
+     "key": "B",
+     "text": "法国侵犯广西"
+    },
+    {
+     "key": "C",
+     "text": "英国入侵西藏、云南"
+    },
+    {
+     "key": "D",
+     "text": "日本侵犯中国台湾"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 4,
+   "origNum": 4,
+   "type": "multi",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "2017 年 10 月，习近平提出“四个伟大”，即伟大斗争、（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "伟大梦想"
+    },
+    {
+     "key": "B",
+     "text": "伟大创造"
+    },
+    {
+     "key": "C",
+     "text": "伟大事业"
+    },
+    {
+     "key": "D",
+     "text": "伟大工程"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 5,
+   "origNum": 5,
+   "type": "multi",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1928 年至 1930 年毛泽东写的有关农村包围城市、武装夺取政权道路理论的文章是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "《反对本本主义》"
+    },
+    {
+     "key": "B",
+     "text": "《中国的红色政权为什么能够存在?》"
+    },
+    {
+     "key": "C",
+     "text": "《星星之火，可以燎原》"
+    },
+    {
+     "key": "D",
+     "text": "《井冈山的斗争》"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 6,
+   "origNum": 6,
+   "type": "multi",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "戊戌维新运动中维新派的局限性主要表现在（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "不敢否定封建主义"
+    },
+    {
+     "key": "B",
+     "text": "对帝国主义抱有幻想"
+    },
+    {
+     "key": "C",
+     "text": "不愿学习西方的政治制度"
+    },
+    {
+     "key": "D",
+     "text": "惧怕人民群众"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 7,
+   "origNum": 7,
+   "type": "multi",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "跳出历史周期率是关系党千秋伟业的一个重大问题。跳出历史周期率的两个答案是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "人民监督"
+    },
+    {
+     "key": "B",
+     "text": "作风优良"
+    },
+    {
+     "key": "C",
+     "text": "纪律严明"
+    },
+    {
+     "key": "D",
+     "text": "自我革命"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 8,
+   "origNum": 8,
+   "type": "multi",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "四个全面战略布局包括（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "全面建成小康社会"
+    },
+    {
+     "key": "B",
+     "text": "全面深化改革"
+    },
+    {
+     "key": "C",
+     "text": "全面从严治党"
+    },
+    {
+     "key": "D",
+     "text": "全面依法治国"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 9,
+   "origNum": 9,
+   "type": "multi",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "1894 年，孙中山组织兴中会，该团体提出的革命纲领主要包括（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "创立合众政府"
+    },
+    {
+     "key": "B",
+     "text": "平均地权"
+    },
+    {
+     "key": "C",
+     "text": "恢复中国"
+    },
+    {
+     "key": "D",
+     "text": "驱除鞑虏"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 10,
+   "origNum": 10,
+   "type": "multi",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "抗日战争是近代以来中华民族反抗外敌入侵第一次取得完全胜利的民族解放战争，中国赢得抗日战争胜利的主要原因是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "中国共产党发挥了中流砥柱的作用"
+    },
+    {
+     "key": "B",
+     "text": "中国的国力空前强大"
+    },
+    {
+     "key": "C",
+     "text": "得到了国际反法西斯力量的同情和支持"
+    },
+    {
+     "key": "D",
+     "text": "中国人民空前的民族觉醒和民族团结"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 11,
+   "origNum": 11,
+   "type": "multi",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "十三届全国人大一次会议的最重要成果和最重大历史贡献，就是通过了《中华人民共和国宪法修正案》。这次宪法修正案的核心要义和精神实质，主要体现在（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "充实完善我国革命和建设发展历程的内容"
+    },
+    {
+     "key": "B",
+     "text": "增加中国共产党领导是中国特色社会主义最本质特征的规定"
+    },
+    {
+     "key": "C",
+     "text": "调整充实中国特色社会主义事业总体布局和第二个百年奋斗目标的内容"
+    },
+    {
+     "key": "D",
+     "text": "完善依法治国和宪法实施举措"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 12,
+   "origNum": 12,
+   "type": "multi",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "毛泽东科学预测抗日战争的发展进程包括三个阶段，分别是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "战略相持"
+    },
+    {
+     "key": "B",
+     "text": "战略反攻"
+    },
+    {
+     "key": "C",
+     "text": "战略防御"
+    },
+    {
+     "key": "D",
+     "text": "战略进攻"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 13,
+   "origNum": 13,
+   "type": "multi",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "1840 年鸦片战争以来，西方列强对中国进行政治控制的主要手段有（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "控制中国的内政外交"
+    },
+    {
+     "key": "B",
+     "text": "扶持收买代理人"
+    },
+    {
+     "key": "C",
+     "text": "发动战争侵占领地"
+    },
+    {
+     "key": "D",
+     "text": "镇压中国人民的反抗"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 14,
+   "origNum": 14,
+   "type": "multi",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "大革命失败的原因包括（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "中国共产党犯了以陈独秀为代表的右倾机会主义错误"
+    },
+    {
+     "key": "B",
+     "text": "反革命力量的强大、资产阶级发生严重的动摇、统一战线出现剧烈的分化"
+    },
+    {
+     "key": "C",
+     "text": "蒋介石集团和汪精卫集团先后叛变革命"
+    },
+    {
+     "key": "D",
+     "text": "共产国际及其代表的错误指导"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 15,
+   "origNum": 15,
+   "type": "multi",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "四项基本原则的内容有（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "坚持马克思列宁主义、毛泽东思想"
+    },
+    {
+     "key": "B",
+     "text": "坚持人民民主专政"
+    },
+    {
+     "key": "C",
+     "text": "坚持社会主义道路"
+    },
+    {
+     "key": "D",
+     "text": "坚持共产党的领导"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 16,
+   "origNum": 16,
+   "type": "multi",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "在党的七届二中全会上，毛泽东提出了“两个务必”的思想，指的是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "务必使同志们继续地保持谦虚、谨慎、不骄、不躁的作风"
+    },
+    {
+     "key": "B",
+     "text": "务必使同志们继续地保持艰苦奋斗的作风"
+    },
+    {
+     "key": "C",
+     "text": "务必保持中国共产党在国家政权中的领导地位"
+    },
+    {
+     "key": "D",
+     "text": "务必坚持走社会主义道路"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 17,
+   "origNum": 17,
+   "type": "multi",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "孙中山等革命党人为维护资产阶级民主革命成果进行的一系列奋斗有（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "护国运动"
+    },
+    {
+     "key": "B",
+     "text": "护法运动"
+    },
+    {
+     "key": "C",
+     "text": "二次革命"
+    },
+    {
+     "key": "D",
+     "text": "新文化运动"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 18,
+   "origNum": 18,
+   "type": "multi",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "1964 年，周恩来提出“四个现代化”的奋斗目标。“四个现代化”指（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "现代农业"
+    },
+    {
+     "key": "B",
+     "text": "现代工业"
+    },
+    {
+     "key": "C",
+     "text": "现代国防"
+    },
+    {
+     "key": "D",
+     "text": "现代科学技术"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 19,
+   "origNum": 19,
+   "type": "multi",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "遵义会议后成立了（ ）组成的三人小组，负责全军的军事行动。",
+   "options": [
+    {
+     "key": "A",
+     "text": "邓小平"
+    },
+    {
+     "key": "B",
+     "text": "毛泽东"
+    },
+    {
+     "key": "C",
+     "text": "王稼祥"
+    },
+    {
+     "key": "D",
+     "text": "周恩来"
+    }
+   ],
+   "answerKeys": [
+    "B",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 20,
+   "origNum": 20,
+   "type": "multi",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "洋务运动失败的主要原因有（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "具有封建性"
+    },
+    {
+     "key": "B",
+     "text": "触动了封建体制，遭到顽固派的反对"
+    },
+    {
+     "key": "C",
+     "text": "对外国具有依赖性"
+    },
+    {
+     "key": "D",
+     "text": "管理具有腐朽性"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 21,
+   "origNum": 21,
+   "type": "multi",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "延安整风运动的主要内容是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "反对党八股以整顿文风"
+    },
+    {
+     "key": "B",
+     "text": "反对主观主义以整顿党风"
+    },
+    {
+     "key": "C",
+     "text": "反对宗派主义以整顿党风"
+    },
+    {
+     "key": "D",
+     "text": "反对主观主义以整顿学风"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 22,
+   "origNum": 22,
+   "type": "multi",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "关于真理标准问题的大讨论（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "为党重新确立实事求是的思想路线，实现历史性的转折作了思想理论准备"
+    },
+    {
+     "key": "B",
+     "text": "成为拨乱反正和改革开放的思想先导"
+    },
+    {
+     "key": "C",
+     "text": "是继延安整风之后又一场马克思主义思想解放运动"
+    },
+    {
+     "key": "D",
+     "text": "是新中国成立以来党的历史上具有深远意义的伟大转折"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 23,
+   "origNum": 23,
+   "type": "multi",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "中国特色社会主义是党和人民多年奋斗、创造、积累的根本成就。改革开放以来中国取得一切成绩和进步的根本原因，归结起来就是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "形成了中国特色社会主义理论体系"
+    },
+    {
+     "key": "B",
+     "text": "完善了中国特色社会主义体制"
+    },
+    {
+     "key": "C",
+     "text": "开辟了中国特色社会主义道路"
+    },
+    {
+     "key": "D",
+     "text": "确立了中国特色社会主义制度"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 24,
+   "origNum": 24,
+   "type": "multi",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "抗日民主根据地建设包括（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "军队战斗力建设"
+    },
+    {
+     "key": "B",
+     "text": "文化建设"
+    },
+    {
+     "key": "C",
+     "text": "减租减息"
+    },
+    {
+     "key": "D",
+     "text": "民主政权建设"
+    }
+   ],
+   "answerKeys": [
+    "B",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 25,
+   "origNum": 25,
+   "type": "multi",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "中华人民共和国成立的伟大历史意义有（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "彻底废除了列强强加给中国的不平等条约和帝国主义在中国的一切特权"
+    },
+    {
+     "key": "B",
+     "text": "彻底改变了中国一穷二白的落后面貌"
+    },
+    {
+     "key": "C",
+     "text": "彻底结束了旧中国半殖民地半封建社会的历史"
+    },
+    {
+     "key": "D",
+     "text": "彻底结束了旧中国一盘散沙的局面"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 26,
+   "origNum": 26,
+   "type": "multi",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "党的十一届三中全会标志着中国共产党重新确立了马克思主义的思想路线、政治路线、组织路线，实现了新中国成立以来党的历史上具有深远意义的伟大转折，开启了我国改革开放和社会主义现代化建设的新时期。全会做出实行改革开放的历史性决策，是基于（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "对社会主义革命和建设实践的深刻总结"
+    },
+    {
+     "key": "B",
+     "text": "对人民群众期盼和需要的深刻体悟"
+    },
+    {
+     "key": "C",
+     "text": "对党和国家前途命运的深刻把握"
+    },
+    {
+     "key": "D",
+     "text": "对时代潮流的深刻洞察"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 27,
+   "origNum": 27,
+   "type": "multi",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "中国新民主主义革命胜利的基本经验是坚持（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "加强共产党自身的建设"
+    },
+    {
+     "key": "B",
+     "text": "群众路线"
+    },
+    {
+     "key": "C",
+     "text": "坚持革命的武装斗争"
+    },
+    {
+     "key": "D",
+     "text": "建立广泛的统一战线"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 28,
+   "origNum": 28,
+   "type": "multi",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "从 1927 年 7 月大革命失败到 1935 年 1 月遵义会议召开，“左”倾错误先后三次在党中央的领导机关取得了统治地位。它们是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "瞿秋白的“左”倾盲动主义"
+    },
+    {
+     "key": "B",
+     "text": "李立三的“左”倾冒险主义"
+    },
+    {
+     "key": "C",
+     "text": "陈独秀“左”倾机会主义"
+    },
+    {
+     "key": "D",
+     "text": "王明的“左”倾教条主义"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 29,
+   "origNum": 29,
+   "type": "multi",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "中国人民抗日战争，是近代以来中华民族反抗外敌入侵第一次取得完全胜利的民族解放战争，其历史意义有（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "对世界各国夺取反法西斯战争的胜利、维护世界和平的伟大事业产生了巨大影响"
+    },
+    {
+     "key": "B",
+     "text": "捍卫了中国的国家主权和领土完整"
+    },
+    {
+     "key": "C",
+     "text": "促进了中华民族的觉醒，使中国人民在精神上、组织上的进步达到了前所未有的高度"
+    },
+    {
+     "key": "D",
+     "text": "促进了中华民族的大团结，弘扬了中华民族的伟大精神"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 30,
+   "origNum": 30,
+   "type": "multi",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "洋务派创办的新式海军有（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "南洋水师"
+    },
+    {
+     "key": "B",
+     "text": "北洋水师"
+    },
+    {
+     "key": "C",
+     "text": "福建水师"
+    },
+    {
+     "key": "D",
+     "text": "广东水师"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 31,
+   "origNum": 31,
+   "type": "multi",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "新文化运动的主要阵地有（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "《时务报》"
+    },
+    {
+     "key": "B",
+     "text": "《中外纪闻》"
+    },
+    {
+     "key": "C",
+     "text": "《新青年》杂志"
+    },
+    {
+     "key": "D",
+     "text": "北京大学"
+    }
+   ],
+   "answerKeys": [
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 32,
+   "origNum": 32,
+   "type": "multi",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "中国共产党在抗日民族统一战线中的策略总方针是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "发展进步势力"
+    },
+    {
+     "key": "B",
+     "text": "打击资产阶级"
+    },
+    {
+     "key": "C",
+     "text": "孤立顽固势力"
+    },
+    {
+     "key": "D",
+     "text": "争取中间势力"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 33,
+   "origNum": 33,
+   "type": "multi",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1948 年 4 月 30 日，中共中央在纪念五一国际劳动节的口号中提出的主张包括（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "成立民主联合政府"
+    },
+    {
+     "key": "B",
+     "text": "召集人民代表大会"
+    },
+    {
+     "key": "C",
+     "text": "制定和平建国纲领"
+    },
+    {
+     "key": "D",
+     "text": "召开政治协商会议"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 34,
+   "origNum": 34,
+   "type": "multi",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "辛亥革命是我国近代史上一次比较完全意义上的资产阶级民主革命。这是因为辛亥革命（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "提出了平均地权，耕者有其田的重要原则"
+    },
+    {
+     "key": "B",
+     "text": "建立了中国近代史上第一个资产阶级政党"
+    },
+    {
+     "key": "C",
+     "text": "制定了比较完整的资产阶级民主革命纲领"
+    },
+    {
+     "key": "D",
+     "text": "结束了封建君主专制制度，建立了资产阶级共和国"
+    }
+   ],
+   "answerKeys": [
+    "B",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 35,
+   "origNum": 35,
+   "type": "multi",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "新文化运动的历史意义表现在它（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "是中国历史上一次前所未有的启蒙运动"
+    },
+    {
+     "key": "B",
+     "text": "在社会上掀起了一股思想解放的潮流"
+    },
+    {
+     "key": "C",
+     "text": "为马克思主义在中国的传播创造了有利条件"
+    },
+    {
+     "key": "D",
+     "text": "彻底否定了孔学的历史作用"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 36,
+   "origNum": 36,
+   "type": "multi",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "国民党政府实行一党专政的军事独裁统治的方法是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "建立了庞大的军队"
+    },
+    {
+     "key": "B",
+     "text": "建立了庞大的全国性特务系统"
+    },
+    {
+     "key": "C",
+     "text": "大力推行保甲制度"
+    },
+    {
+     "key": "D",
+     "text": "厉行文化专制主义"
+    }
+   ],
+   "answerKeys": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 37,
+   "origNum": 1,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "太平天国定都天京后，颁布了以解决土地问题为中心的（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "《天朝田亩制度》"
+    },
+    {
+     "key": "B",
+     "text": "《三民主义》"
+    },
+    {
+     "key": "C",
+     "text": "《明定国是诏》"
+    },
+    {
+     "key": "D",
+     "text": "《资政新篇》"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 38,
+   "origNum": 2,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1928 年 12 月 29 日发出通告，宣布“遵守三民主义，服从国民政府，改易旗帜”的人是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "阎锡山"
+    },
+    {
+     "key": "B",
+     "text": "冯玉祥"
+    },
+    {
+     "key": "C",
+     "text": "李宗仁"
+    },
+    {
+     "key": "D",
+     "text": "张学良"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 39,
+   "origNum": 3,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "抗战胜利后，经过重庆谈判国共双方为确认和平建国的基本方针而达成的协议是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "《共同纲领》"
+    },
+    {
+     "key": "B",
+     "text": "双十协定"
+    },
+    {
+     "key": "C",
+     "text": "中共中央《对目前时局的宣言》"
+    },
+    {
+     "key": "D",
+     "text": "《抗战胜利后的时局和我们的方针》"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 40,
+   "origNum": 4,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "中国近代史的开端是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "第一次鸦片战争"
+    },
+    {
+     "key": "B",
+     "text": "第二次鸦片战争"
+    },
+    {
+     "key": "C",
+     "text": "虎门销烟"
+    },
+    {
+     "key": "D",
+     "text": "甲午中日战争"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 41,
+   "origNum": 5,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "党的二十大强调，（ ）是我们立党立国、兴党兴国的根本指导思想。",
+   "options": [
+    {
+     "key": "A",
+     "text": "自由资本主义"
+    },
+    {
+     "key": "B",
+     "text": "民主主义"
+    },
+    {
+     "key": "C",
+     "text": "共和主义"
+    },
+    {
+     "key": "D",
+     "text": "马克思主义"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 42,
+   "origNum": 6,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "标志十年内战的局面结束，国内和平基本实现，成为时局转换的枢纽的是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "蒋介石发表庐山谈话"
+    },
+    {
+     "key": "B",
+     "text": "中共瓦窑堡会议的召开"
+    },
+    {
+     "key": "C",
+     "text": "国民党五届三中全会的召开"
+    },
+    {
+     "key": "D",
+     "text": "西安事变的和平解决"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 43,
+   "origNum": 7,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "干部队伍“四化”建设的目的，是为了实现干部队伍革命化，（ ），知识化，专业化。",
+   "options": [
+    {
+     "key": "A",
+     "text": "年轻化"
+    },
+    {
+     "key": "B",
+     "text": "多样化"
+    },
+    {
+     "key": "C",
+     "text": "成熟化"
+    },
+    {
+     "key": "D",
+     "text": "先进化"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 44,
+   "origNum": 8,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "中国近代史以鸦片战争为起点，主要是因为（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "中国第一次被英国战败"
+    },
+    {
+     "key": "B",
+     "text": "社会性质开始发生根本变化"
+    },
+    {
+     "key": "C",
+     "text": "长期闭关锁国状况被打破"
+    },
+    {
+     "key": "D",
+     "text": "民族矛盾取代了阶级矛盾"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 45,
+   "origNum": 9,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "抗战后期，国民党军队遭到大溃败的战役是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "长沙会战"
+    },
+    {
+     "key": "B",
+     "text": "武汉会战"
+    },
+    {
+     "key": "C",
+     "text": "淞沪会战"
+    },
+    {
+     "key": "D",
+     "text": "豫湘桂战役"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 46,
+   "origNum": 10,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "（ ）意味着近代以来久经磨难的中华民族迎来了从站起来、富起来到强起来的伟大飞跃，迎来了实现中华民族伟大复兴的光明前景",
+   "options": [
+    {
+     "key": "A",
+     "text": "中国特色社会主义进入新时代"
+    },
+    {
+     "key": "B",
+     "text": "中国特色社会主义进入新阶段"
+    },
+    {
+     "key": "C",
+     "text": "中国特色社会主义进入新起点"
+    },
+    {
+     "key": "D",
+     "text": "中国特色社会主义进入新时期"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 47,
+   "origNum": 11,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "明确提出全面建设小康社会的奋斗目标是在（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "中共十五大"
+    },
+    {
+     "key": "B",
+     "text": "中共十四大"
+    },
+    {
+     "key": "C",
+     "text": "中共十七大"
+    },
+    {
+     "key": "D",
+     "text": "中共十六大"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 48,
+   "origNum": 12,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "（ ）中，北洋舰队全军覆没，标志着以“自强”和“求富”为目标的洋务运动失败。",
+   "options": [
+    {
+     "key": "A",
+     "text": "八国联军侵华战争"
+    },
+    {
+     "key": "B",
+     "text": "甲午中日战争"
+    },
+    {
+     "key": "C",
+     "text": "中法战争"
+    },
+    {
+     "key": "D",
+     "text": "第二次鸦片战争"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 49,
+   "origNum": 13,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "党的十九大以来，党中央强调新时代坚持和发展中国特色社会主义，根本动力仍然是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "全面从严治党"
+    },
+    {
+     "key": "B",
+     "text": "全面建设社会主义现代化国家"
+    },
+    {
+     "key": "C",
+     "text": "全面依法治国"
+    },
+    {
+     "key": "D",
+     "text": "全面深化改革"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 50,
+   "origNum": 14,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "近代中国睁眼看世界的第一人是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "林则徐"
+    },
+    {
+     "key": "B",
+     "text": "严复"
+    },
+    {
+     "key": "C",
+     "text": "魏源"
+    },
+    {
+     "key": "D",
+     "text": "龚自珍"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 51,
+   "origNum": 15,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "中共十五大把（ ）同马克思列宁主义、毛泽东思想一道确立为中国共产党的指导思想。",
+   "options": [
+    {
+     "key": "A",
+     "text": "邓小平理论"
+    },
+    {
+     "key": "B",
+     "text": "“三个代表”重要思想"
+    },
+    {
+     "key": "C",
+     "text": "科学发展观"
+    },
+    {
+     "key": "D",
+     "text": "有中国特色的社会主义理论"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 52,
+   "origNum": 16,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "毛泽东《论十大关系》报告围绕的基本方针是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "走中国特色社会主义道路"
+    },
+    {
+     "key": "B",
+     "text": "独立自主"
+    },
+    {
+     "key": "C",
+     "text": "自力更生为主，争取外援为辅"
+    },
+    {
+     "key": "D",
+     "text": "调动一切积极因素，为社会主义事业服务"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 53,
+   "origNum": 17,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "鸦片战争前中国的社会性质是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "半殖民地社会"
+    },
+    {
+     "key": "B",
+     "text": "封建社会"
+    },
+    {
+     "key": "C",
+     "text": "半封建社会"
+    },
+    {
+     "key": "D",
+     "text": "半殖民地半封建社会"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 54,
+   "origNum": 18,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "“中学为体，西学为用”思想的提出者属于（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "资产阶级革命派"
+    },
+    {
+     "key": "B",
+     "text": "资产阶级改良派"
+    },
+    {
+     "key": "C",
+     "text": "洋务派"
+    },
+    {
+     "key": "D",
+     "text": "农民阶级革命派"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 55,
+   "origNum": 19,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "1843 年，洪秀全、冯云山创立（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "强国会"
+    },
+    {
+     "key": "B",
+     "text": "太平天国"
+    },
+    {
+     "key": "C",
+     "text": "拜上帝教"
+    },
+    {
+     "key": "D",
+     "text": "捻党"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 56,
+   "origNum": 20,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "近代中国贫困和落后的最主要根源是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "资本-帝国主义的侵略"
+    },
+    {
+     "key": "B",
+     "text": "社会矛盾尖锐"
+    },
+    {
+     "key": "C",
+     "text": "吏治腐败"
+    },
+    {
+     "key": "D",
+     "text": "经济衰颓"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 57,
+   "origNum": 21,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "新文化运动兴起的标志是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "蔡元培就任北京大学校长"
+    },
+    {
+     "key": "B",
+     "text": "胡适发表《文学改良刍议》"
+    },
+    {
+     "key": "C",
+     "text": "陈独秀在上海创办《新青年》"
+    },
+    {
+     "key": "D",
+     "text": "鲁迅发表《狂人日记》"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 58,
+   "origNum": 22,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "中法战争期间，清军在广西大败法国侵略者取得重大胜利的著名战役是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "镇南关大捷"
+    },
+    {
+     "key": "B",
+     "text": "台儿庄大捷"
+    },
+    {
+     "key": "C",
+     "text": "平型关大捷"
+    },
+    {
+     "key": "D",
+     "text": "黄海海战"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 59,
+   "origNum": 23,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "抗日民族统一战线中的进步势力和基础是指（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "开明绅士和地方实力派"
+    },
+    {
+     "key": "B",
+     "text": "大地主大资产阶级的抗日派"
+    },
+    {
+     "key": "C",
+     "text": "民族资产阶级"
+    },
+    {
+     "key": "D",
+     "text": "工人、农民和城市小资产阶级"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 60,
+   "origNum": 24,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "西方列强瓜分中国的图谋破产的最根本原因是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "帝国主义列强之间的矛盾"
+    },
+    {
+     "key": "B",
+     "text": "国际上的正义力量"
+    },
+    {
+     "key": "C",
+     "text": "中华民族不屈不挠的反侵略斗争"
+    },
+    {
+     "key": "D",
+     "text": "中国地域辽阔，人口众多"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 61,
+   "origNum": 25,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "近代以后，面对亡国灭种的危机，喊出了“振兴中华”这个时代最强音的是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "林则徐"
+    },
+    {
+     "key": "B",
+     "text": "孙中山"
+    },
+    {
+     "key": "C",
+     "text": "魏源"
+    },
+    {
+     "key": "D",
+     "text": "李大钊"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 62,
+   "origNum": 26,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "2005 年 3 月 14 日，（ ）高票通过《反分裂国家法》。",
+   "options": [
+    {
+     "key": "A",
+     "text": "十届全国人大三次会议"
+    },
+    {
+     "key": "B",
+     "text": "十届全国人大一次会议"
+    },
+    {
+     "key": "C",
+     "text": "十届全国人大二次会议"
+    },
+    {
+     "key": "D",
+     "text": "十届全国人大四次会议"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 63,
+   "origNum": 27,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "抗战以来,国民党正面战场取得的最大胜利是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "平型关大捷"
+    },
+    {
+     "key": "B",
+     "text": "太原会战"
+    },
+    {
+     "key": "C",
+     "text": "台儿庄战役"
+    },
+    {
+     "key": "D",
+     "text": "淞沪会战"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 64,
+   "origNum": 28,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1947 年 10 月，被国民党当局宣布“为非法团体”，明令对该组织及其成员的一切活动“严加取缔”的民主党派是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "中国农工民主党"
+    },
+    {
+     "key": "B",
+     "text": "中国民主建国会"
+    },
+    {
+     "key": "C",
+     "text": "中国民主促进会"
+    },
+    {
+     "key": "D",
+     "text": "中国民主同盟"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 65,
+   "origNum": 29,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "中国特色社会主义最本质的特征是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "实现中华民族伟大复兴"
+    },
+    {
+     "key": "B",
+     "text": "解放生产力，发展生产力"
+    },
+    {
+     "key": "C",
+     "text": "中国共产党领导"
+    },
+    {
+     "key": "D",
+     "text": "消灭剥削，消灭压迫"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 66,
+   "origNum": 30,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "关于改革、发展与稳定之间的关系，下面表述正确的是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "稳定是前提，改革是动力，发展是目标"
+    },
+    {
+     "key": "B",
+     "text": "稳定是目的，改革是动力，发展是前提"
+    },
+    {
+     "key": "C",
+     "text": "稳定是动力，改革是前提，发展是目标"
+    },
+    {
+     "key": "D",
+     "text": "稳定是任务，改革是动力，发展是前提"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 67,
+   "origNum": 31,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "同盟会的机关报是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "《民报》"
+    },
+    {
+     "key": "B",
+     "text": "《万国公报》"
+    },
+    {
+     "key": "C",
+     "text": "《新民丛报》"
+    },
+    {
+     "key": "D",
+     "text": "《顺天时报》"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 68,
+   "origNum": 32,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "近代中国的反侵略战争屡遭失败最重要的原因是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "社会矛盾尖锐"
+    },
+    {
+     "key": "B",
+     "text": "经济技术落后"
+    },
+    {
+     "key": "C",
+     "text": "文化专制主义"
+    },
+    {
+     "key": "D",
+     "text": "社会制度腐败"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 69,
+   "origNum": 33,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "大革命失败后，湘赣边界秋收起义的时间是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "1927 年 8 月 1 日"
+    },
+    {
+     "key": "B",
+     "text": "1926 年 5 月 9 日"
+    },
+    {
+     "key": "C",
+     "text": "1927 年9 月9 日"
+    },
+    {
+     "key": "D",
+     "text": "1927 年 12 月 11 日"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 70,
+   "origNum": 34,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "新民主主义革命的开端是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "中国共产党的成立"
+    },
+    {
+     "key": "B",
+     "text": "中国无产阶级的产生"
+    },
+    {
+     "key": "C",
+     "text": "中共二大"
+    },
+    {
+     "key": "D",
+     "text": "五四运动"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 71,
+   "origNum": 35,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "标志着中国进入改革开放和社会主义现代化建设的历史新时期的重要会议是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "中共十一届三中全会"
+    },
+    {
+     "key": "B",
+     "text": "中共十二届三中全会"
+    },
+    {
+     "key": "C",
+     "text": "中共十四届三中全会"
+    },
+    {
+     "key": "D",
+     "text": "中共十三届三中全会"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 72,
+   "origNum": 36,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "（ ）是近代中国最革命的阶级。",
+   "options": [
+    {
+     "key": "A",
+     "text": "资产阶级"
+    },
+    {
+     "key": "B",
+     "text": "农民阶级"
+    },
+    {
+     "key": "C",
+     "text": "地主阶级"
+    },
+    {
+     "key": "D",
+     "text": "新兴的工人阶级"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 73,
+   "origNum": 37,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "“戊戌六君子”不包括以下的（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "梁启超"
+    },
+    {
+     "key": "B",
+     "text": "杨锐"
+    },
+    {
+     "key": "C",
+     "text": "康广仁"
+    },
+    {
+     "key": "D",
+     "text": "谭嗣同"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 74,
+   "origNum": 38,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "（ ）“构建人类命运共同体”首次被写入联合国安理会第 2344 号决议文件。",
+   "options": [
+    {
+     "key": "A",
+     "text": "2015 年 3 月"
+    },
+    {
+     "key": "B",
+     "text": "2016 年 3 月"
+    },
+    {
+     "key": "C",
+     "text": "2017 年3 月"
+    },
+    {
+     "key": "D",
+     "text": "2014 年 3 月"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 75,
+   "origNum": 39,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "抗日战争期间，抗日根据地实行的土地政策是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "减租减息政策"
+    },
+    {
+     "key": "B",
+     "text": "“地主不分田，富农分坏田”的政策"
+    },
+    {
+     "key": "C",
+     "text": "“没收地主土地”的政策"
+    },
+    {
+     "key": "D",
+     "text": "“耕者有其田”的政策"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 76,
+   "origNum": 40,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "宣告延续了 22 年的国民党反动统治覆灭的事件是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "人民解放军强渡长江"
+    },
+    {
+     "key": "B",
+     "text": "人民解放军占领南京"
+    },
+    {
+     "key": "C",
+     "text": "人民解放军三大战役的胜利"
+    },
+    {
+     "key": "D",
+     "text": "国共北平和谈的破裂"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 77,
+   "origNum": 41,
+   "type": "single",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "1953 年中国共产党提出“一化三改”的过渡时期总路线，其中“一化”是指（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "社会主义工业化"
+    },
+    {
+     "key": "B",
+     "text": "农业合作化"
+    },
+    {
+     "key": "C",
+     "text": "科学技术现代化"
+    },
+    {
+     "key": "D",
+     "text": "社会主义现代化"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 78,
+   "origNum": 42,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1945 年 8 月至 10 月，国共双方举行了确认和平建国基本方针的（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "南京谈判"
+    },
+    {
+     "key": "B",
+     "text": "北平谈判"
+    },
+    {
+     "key": "C",
+     "text": "重庆谈判"
+    },
+    {
+     "key": "D",
+     "text": "西安谈判"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 79,
+   "origNum": 43,
+   "type": "single",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "我国在社会主义改造中对资本主义工商业采取的政策是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "保护"
+    },
+    {
+     "key": "B",
+     "text": "和平赎买"
+    },
+    {
+     "key": "C",
+     "text": "国家资本主义"
+    },
+    {
+     "key": "D",
+     "text": "没收"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 80,
+   "origNum": 44,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "1981 年 6 月，中共十一届六中全会通过《关于建国以来党的若干历史问题的决议》，标志着指导思想上拨乱反正的胜利完成，其核心问题是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "坚持改革开放"
+    },
+    {
+     "key": "B",
+     "text": "平反一批重大的冤、假、错案"
+    },
+    {
+     "key": "C",
+     "text": "科学地评价毛泽东的历史功过，确立毛泽东思想的历史地位"
+    },
+    {
+     "key": "D",
+     "text": "解决一些“文化大革命”遗留的和历史遗留的问题"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 81,
+   "origNum": 45,
+   "type": "single",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "三大改造中，对农业采取的方针是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "平均分配土地"
+    },
+    {
+     "key": "B",
+     "text": "耕者有其田"
+    },
+    {
+     "key": "C",
+     "text": "合作化"
+    },
+    {
+     "key": "D",
+     "text": "减租减息"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 82,
+   "origNum": 46,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "中国历史上第一部具有资产阶级共和国宪法性质的法典是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "《中华民国宪法》"
+    },
+    {
+     "key": "B",
+     "text": "《中华民国约法》"
+    },
+    {
+     "key": "C",
+     "text": "《中华民国临时约法》"
+    },
+    {
+     "key": "D",
+     "text": "《钦定宪法大纲》"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 83,
+   "origNum": 47,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "天平天国农民战争后期颁布的社会发展方案是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "《临时约法》"
+    },
+    {
+     "key": "B",
+     "text": "《天朝田亩制度》"
+    },
+    {
+     "key": "C",
+     "text": "《资政新篇》"
+    },
+    {
+     "key": "D",
+     "text": "《中国土地法大纲》"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 84,
+   "origNum": 48,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "洋务运动的指导思想是（ ） 。",
+   "options": [
+    {
+     "key": "A",
+     "text": "中学为体、西学为用"
+    },
+    {
+     "key": "B",
+     "text": "西学为体、中学为用"
+    },
+    {
+     "key": "C",
+     "text": "物竞天择、适者生存"
+    },
+    {
+     "key": "D",
+     "text": "师夷长技以制夷"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 85,
+   "origNum": 49,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "中国共产党独立领导革命斗争，创建人民军队和武装夺取政权的伟大开端是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "五卅运动"
+    },
+    {
+     "key": "B",
+     "text": "广州起义"
+    },
+    {
+     "key": "C",
+     "text": "南昌起义"
+    },
+    {
+     "key": "D",
+     "text": "秋收起义"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 86,
+   "origNum": 50,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "清政府于 1906 年宣布“预备仿行宪政”，并于 1908 年颁布了（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "《明定国是》"
+    },
+    {
+     "key": "B",
+     "text": "《钦定宪法大纲》"
+    },
+    {
+     "key": "C",
+     "text": "《中华民国临时约法》"
+    },
+    {
+     "key": "D",
+     "text": "《商律》"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 87,
+   "origNum": 51,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "1898 年 6 月 11 日，在维新派的推动和策划下颁布“明定国是”谕旨、宣布开始变法的皇帝是 （ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "光绪皇帝"
+    },
+    {
+     "key": "B",
+     "text": "宣统皇帝"
+    },
+    {
+     "key": "C",
+     "text": "同治皇帝"
+    },
+    {
+     "key": "D",
+     "text": "咸丰皇帝"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 88,
+   "origNum": 52,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "从党的（ ）开始，围绕着实现社会主义现代化和中华民族伟大复兴这个总任务，中国特色社会主义新时代的大幕徐徐拉开。",
+   "options": [
+    {
+     "key": "A",
+     "text": "十六大"
+    },
+    {
+     "key": "B",
+     "text": "十八大"
+    },
+    {
+     "key": "C",
+     "text": "十七大"
+    },
+    {
+     "key": "D",
+     "text": "十九大"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 89,
+   "origNum": 53,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "1840-1919 年间，中国历次反侵略战争失败的根本原因是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "经济技术的落后"
+    },
+    {
+     "key": "B",
+     "text": "前线将领的指挥失误"
+    },
+    {
+     "key": "C",
+     "text": "社会制度的腐败"
+    },
+    {
+     "key": "D",
+     "text": "西方资本—帝国主义国家的强大"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 90,
+   "origNum": 54,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "中国共产党确立毛泽东思想为党的指导思想的会议是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "洛川会议"
+    },
+    {
+     "key": "B",
+     "text": "七届二中全会"
+    },
+    {
+     "key": "C",
+     "text": "八七会议"
+    },
+    {
+     "key": "D",
+     "text": "中共七大"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 91,
+   "origNum": 55,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "新文化运动的口号是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "理性和科学"
+    },
+    {
+     "key": "B",
+     "text": "民主和科学"
+    },
+    {
+     "key": "C",
+     "text": "民主和自由"
+    },
+    {
+     "key": "D",
+     "text": "平等和博爱"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 92,
+   "origNum": 56,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "党的二十大强调了科技是第一生产力、（ ）是第一资源、创新是第一动力，要实施科教兴国战略，强化现代化建设人才支撑。",
+   "options": [
+    {
+     "key": "A",
+     "text": "经济"
+    },
+    {
+     "key": "B",
+     "text": "生产力"
+    },
+    {
+     "key": "C",
+     "text": "人才"
+    },
+    {
+     "key": "D",
+     "text": "文化"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 93,
+   "origNum": 57,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "太平天国由盛转衰的分水岭是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "天京事变"
+    },
+    {
+     "key": "B",
+     "text": "定都天京"
+    },
+    {
+     "key": "C",
+     "text": "永安建制"
+    },
+    {
+     "key": "D",
+     "text": "西征与北伐"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 94,
+   "origNum": 58,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "在中法战争期间指挥清军取得镇南关大捷的爱国将领是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "陈化成"
+    },
+    {
+     "key": "B",
+     "text": "冯子材"
+    },
+    {
+     "key": "C",
+     "text": "关天培"
+    },
+    {
+     "key": "D",
+     "text": "邓世昌"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 95,
+   "origNum": 59,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "（ ）是人民军队区别于一切旧军队的政治特质和根本优势。",
+   "options": [
+    {
+     "key": "A",
+     "text": "党对军队的绝对领导"
+    },
+    {
+     "key": "B",
+     "text": "思想建军"
+    },
+    {
+     "key": "C",
+     "text": "作风优良"
+    },
+    {
+     "key": "D",
+     "text": "能大胜仗"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 96,
+   "origNum": 60,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "明确提出我国经济体制改革的目标是建立社会主义市场经济体制的会议是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "中共十三大"
+    },
+    {
+     "key": "B",
+     "text": "中共十五大"
+    },
+    {
+     "key": "C",
+     "text": "中共十六大"
+    },
+    {
+     "key": "D",
+     "text": "中共十四大"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 97,
+   "origNum": 61,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "科学发展观的核心是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "统筹兼顾"
+    },
+    {
+     "key": "B",
+     "text": "以人为本"
+    },
+    {
+     "key": "C",
+     "text": "可持续发展"
+    },
+    {
+     "key": "D",
+     "text": "发展"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 98,
+   "origNum": 62,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1931 年 11 月，中华苏维埃第一次全国代表大会在（ ）召开。",
+   "options": [
+    {
+     "key": "A",
+     "text": "贵州遵义"
+    },
+    {
+     "key": "B",
+     "text": "江西瑞金"
+    },
+    {
+     "key": "C",
+     "text": "嘉兴南湖"
+    },
+    {
+     "key": "D",
+     "text": "湖南长沙"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 99,
+   "origNum": 63,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "辛亥革命是 20 世纪中国历史上第一次巨变,因为它（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "推翻了两千多年的帝制"
+    },
+    {
+     "key": "B",
+     "text": "是中国现代史的开端"
+    },
+    {
+     "key": "C",
+     "text": "颁布《临时约法》,结束了半殖民地半封建社会历史"
+    },
+    {
+     "key": "D",
+     "text": "是新民主主义革命的开端"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 100,
+   "origNum": 64,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "党的（ ）决定党的建设的方向和效果，是党的建设的“灵魂”和“根基”。",
+   "options": [
+    {
+     "key": "A",
+     "text": "思想建设"
+    },
+    {
+     "key": "B",
+     "text": "政治建设"
+    },
+    {
+     "key": "C",
+     "text": "组织建设"
+    },
+    {
+     "key": "D",
+     "text": "作风建设"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 101,
+   "origNum": 65,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "1911 年爆发的保路风潮中，反应最激烈的省份是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "湖北"
+    },
+    {
+     "key": "B",
+     "text": "湖南"
+    },
+    {
+     "key": "C",
+     "text": "四川"
+    },
+    {
+     "key": "D",
+     "text": "广东"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 102,
+   "origNum": 66,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "中国近代史上提出“师夷长技以制夷”主张的是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "魏源"
+    },
+    {
+     "key": "B",
+     "text": "龚自珍"
+    },
+    {
+     "key": "C",
+     "text": "林则徐"
+    },
+    {
+     "key": "D",
+     "text": "严复"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 103,
+   "origNum": 67,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "1987 年 10 月，中国共产党第十三次全国代表大会提出的党在社会主义初级阶段的基本路线被概括为 （ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "“一个中心、两个基本点”"
+    },
+    {
+     "key": "B",
+     "text": "“三步走”"
+    },
+    {
+     "key": "C",
+     "text": "“一化三改”"
+    },
+    {
+     "key": "D",
+     "text": "“一体两翼”"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 104,
+   "origNum": 68,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "抗日战争相持阶段到来以后，以蒋介石为代表的国民党亲英美派开始推行（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "积极防御的方针"
+    },
+    {
+     "key": "B",
+     "text": "消极防御的方针"
+    },
+    {
+     "key": "C",
+     "text": "消极抗日、积极反共的政策"
+    },
+    {
+     "key": "D",
+     "text": "片面抗战路线"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 105,
+   "origNum": 69,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "粉碎“四人帮”后，要在短期内消除“文化大革命”在政治思想上造成的严重混乱的最突出障碍是 （ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "“阶级斗争为纲”"
+    },
+    {
+     "key": "B",
+     "text": "“两个凡是”"
+    },
+    {
+     "key": "C",
+     "text": "反击右倾翻案风"
+    },
+    {
+     "key": "D",
+     "text": "无产阶级专政下继续革命"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 106,
+   "origNum": 70,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "中国近代第一个领导资产阶级革命的全国性政党是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "兴中会"
+    },
+    {
+     "key": "B",
+     "text": "中国同盟会"
+    },
+    {
+     "key": "C",
+     "text": "国民党"
+    },
+    {
+     "key": "D",
+     "text": "光复会"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 107,
+   "origNum": 71,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "资产阶级革命派的阶级基础是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "农民阶级"
+    },
+    {
+     "key": "B",
+     "text": "大地主大资产阶级"
+    },
+    {
+     "key": "C",
+     "text": "工人阶级"
+    },
+    {
+     "key": "D",
+     "text": "民族资产阶级"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 108,
+   "origNum": 72,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "毛泽东在（ ）上提出著名言论，“须知政权是由枪杆子中取得的。”",
+   "options": [
+    {
+     "key": "A",
+     "text": "秋收起义"
+    },
+    {
+     "key": "B",
+     "text": "南昌起义"
+    },
+    {
+     "key": "C",
+     "text": "广州起义"
+    },
+    {
+     "key": "D",
+     "text": "八七会议"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 109,
+   "origNum": 73,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "2014 年，习近平在（ ）上首次提出“总体国家安全观”必须坚持总体国家安全观，走出一条中国特色国家安全道路。",
+   "options": [
+    {
+     "key": "A",
+     "text": "十八届中央国家安全委员会第一次会议"
+    },
+    {
+     "key": "B",
+     "text": "十八届三中全会"
+    },
+    {
+     "key": "C",
+     "text": "十八届四中全会"
+    },
+    {
+     "key": "D",
+     "text": "十八届中央国家战略委员会第一次会议"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 110,
+   "origNum": 74,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1927 年国民党在全国建立的统治是代表（ ）的一党专政和军事独裁统治。",
+   "options": [
+    {
+     "key": "A",
+     "text": "帝国主义在华利益"
+    },
+    {
+     "key": "B",
+     "text": "中国地主阶级利益"
+    },
+    {
+     "key": "C",
+     "text": "中国资产阶级利益"
+    },
+    {
+     "key": "D",
+     "text": "中国地主阶级、买办性的大资产阶级利益"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 111,
+   "origNum": 75,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "（ ）以后，中国人民的民族意识开始普遍觉醒。",
+   "options": [
+    {
+     "key": "A",
+     "text": "中法战争"
+    },
+    {
+     "key": "B",
+     "text": "鸦片战争"
+    },
+    {
+     "key": "C",
+     "text": "八国联军侵华战争"
+    },
+    {
+     "key": "D",
+     "text": "甲午中日战争"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 112,
+   "origNum": 76,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "2025 年 10 月 24 日，十四届全国人大常委会第十八次会议表决通过决定，以法律形式将（ ）设立为台湾光复纪念日。",
+   "options": [
+    {
+     "key": "A",
+     "text": "10 月25日"
+    },
+    {
+     "key": "B",
+     "text": "9 月 2 日"
+    },
+    {
+     "key": "C",
+     "text": "10 月 24 日"
+    },
+    {
+     "key": "D",
+     "text": "9 月 3 日"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 113,
+   "origNum": 77,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "标志着中国人民抗日救亡运动新高潮到来的运动是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一二一运动"
+    },
+    {
+     "key": "B",
+     "text": "一二九运动"
+    },
+    {
+     "key": "C",
+     "text": "五卅运动"
+    },
+    {
+     "key": "D",
+     "text": "五四运动"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 114,
+   "origNum": 78,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "辛亥革命前孙中山领导的同盟会先后发动了多次武装起义，其中影响最大的是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "武昌起义"
+    },
+    {
+     "key": "B",
+     "text": "广州黄花岗起义"
+    },
+    {
+     "key": "C",
+     "text": "二次革命"
+    },
+    {
+     "key": "D",
+     "text": "萍浏醴起义"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 115,
+   "origNum": 79,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "洋务运动破产的标志是（ ） 。",
+   "options": [
+    {
+     "key": "A",
+     "text": "甲午战争失败"
+    },
+    {
+     "key": "B",
+     "text": "鸦片战争失败"
+    },
+    {
+     "key": "C",
+     "text": "中法战争失败"
+    },
+    {
+     "key": "D",
+     "text": "八国联军侵华战争失败"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 116,
+   "origNum": 80,
+   "type": "single",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "1957 年，毛泽东在扩大的最高国务会议上科学分析社会主义社会基本矛盾的著作是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "《论十大关系》"
+    },
+    {
+     "key": "B",
+     "text": "《关于中华人民共和国宪法草案》"
+    },
+    {
+     "key": "C",
+     "text": "《论无产阶级专政的历史经验》"
+    },
+    {
+     "key": "D",
+     "text": "《关于正确处理人民内部矛盾的问题》"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 117,
+   "origNum": 81,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "结束王明的\"左\"倾冒险主义在党中央的统治，确立了毛泽东的领导地位的重要会议是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "瓦窑堡会议"
+    },
+    {
+     "key": "B",
+     "text": "中共七大"
+    },
+    {
+     "key": "C",
+     "text": "遵义会议"
+    },
+    {
+     "key": "D",
+     "text": "八七会议"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 118,
+   "origNum": 82,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "中国人民抗日战争胜利的纪念日是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "9 月 2 日"
+    },
+    {
+     "key": "B",
+     "text": "8 月 15 日"
+    },
+    {
+     "key": "C",
+     "text": "9 月3 日"
+    },
+    {
+     "key": "D",
+     "text": "8 月 12 日"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 119,
+   "origNum": 83,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "中国共产党成立后，党的工作重点在（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "组织工人运动"
+    },
+    {
+     "key": "B",
+     "text": "开展土地革命"
+    },
+    {
+     "key": "C",
+     "text": "发动农民"
+    },
+    {
+     "key": "D",
+     "text": "开展武装斗争"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 120,
+   "origNum": 84,
+   "type": "single",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "1950 年 6 月，中央人民政府颁布的土地法是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "中华人民共和国土地改革法"
+    },
+    {
+     "key": "B",
+     "text": "中国土地法大纲"
+    },
+    {
+     "key": "C",
+     "text": "中国土地改革法"
+    },
+    {
+     "key": "D",
+     "text": "中华人民共和国土地法"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 121,
+   "origNum": 85,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "十三届全国人大三次会议通过（ ），是新时代中国特色社会主义制度建设、法治建设的一个重大标志性成果",
+   "options": [
+    {
+     "key": "A",
+     "text": "中华人民共和国民法典"
+    },
+    {
+     "key": "B",
+     "text": "中华人民共和国民族区域自治法"
+    },
+    {
+     "key": "C",
+     "text": "中华人民共和国婚姻法"
+    },
+    {
+     "key": "D",
+     "text": "中华人民共和国反分裂国家法"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 122,
+   "origNum": 86,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "习近平指出，（ ）是爱国主义、集体主义、社会主义精神的传承和发展，是中国精神的生动诠释，丰富了民族精神和时代精神的内涵。",
+   "options": [
+    {
+     "key": "A",
+     "text": "抗疫精神"
+    },
+    {
+     "key": "B",
+     "text": "雷锋精神"
+    },
+    {
+     "key": "C",
+     "text": "延安精神"
+    },
+    {
+     "key": "D",
+     "text": "长征精神"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 123,
+   "origNum": 87,
+   "type": "single",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "1956 年社会主义改造基本完成。随着中国建立了社会主义基本政治制度，社会主义基本经济制度也建立起来。中国社会主义基本制度的建立，标志着（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "社会主义工业化已经初步实现"
+    },
+    {
+     "key": "B",
+     "text": "进入了全面建设社会主义的历史阶段"
+    },
+    {
+     "key": "C",
+     "text": "半殖民地半封建社会结束"
+    },
+    {
+     "key": "D",
+     "text": "新民主主义革命基本胜利"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 124,
+   "origNum": 88,
+   "type": "single",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "在 1921 年中国共产党诞生至 1949 年新中国成立以前的时期，中国存在着三种主要的政治力量。其中，作为中间势力、民主革命力量之一的是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "城市小资产阶级"
+    },
+    {
+     "key": "B",
+     "text": "农民阶级"
+    },
+    {
+     "key": "C",
+     "text": "官僚资产阶级"
+    },
+    {
+     "key": "D",
+     "text": "民族资产阶级"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 125,
+   "origNum": 89,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "继延安整风之后又一场马克思主义思想解放运动是指（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "中共十三大"
+    },
+    {
+     "key": "B",
+     "text": "中共十一届三中全会"
+    },
+    {
+     "key": "C",
+     "text": "十一届三中全会前的中央工作会议"
+    },
+    {
+     "key": "D",
+     "text": "关于真理标准问题的大讨论"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 126,
+   "origNum": 90,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "中国共产党开始从大革命失败到土地革命战争兴起的转折是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "八七会议的召开"
+    },
+    {
+     "key": "B",
+     "text": "南昌起义"
+    },
+    {
+     "key": "C",
+     "text": "井冈山革命根据地的创立"
+    },
+    {
+     "key": "D",
+     "text": "工农武装割据思想的提出"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 127,
+   "origNum": 91,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "抗日战争时期，中国共产党解决农民问题的基本政策是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "土地国有"
+    },
+    {
+     "key": "B",
+     "text": "减租减息"
+    },
+    {
+     "key": "C",
+     "text": "按人口平均分配土地"
+    },
+    {
+     "key": "D",
+     "text": "没收地主土地"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 128,
+   "origNum": 92,
+   "type": "single",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "过渡时期总路线的主体是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "资本主义工商业改造"
+    },
+    {
+     "key": "B",
+     "text": "社会主义工业化"
+    },
+    {
+     "key": "C",
+     "text": "社会主义改造"
+    },
+    {
+     "key": "D",
+     "text": "农业和手工业的社会主义改造"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 129,
+   "origNum": 93,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "1978 年 12 月 13 日，邓小平在中央工作会议闭幕会上发表讲话的题目是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "《实现四化，永不称霸》"
+    },
+    {
+     "key": "B",
+     "text": "《解放思想，实事求是，团结一致向前看》"
+    },
+    {
+     "key": "C",
+     "text": "《尊重知识，尊重人才》"
+    },
+    {
+     "key": "D",
+     "text": "《完整地准确地理解毛泽东思想》"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 130,
+   "origNum": 94,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "中国封建社会政治的基本特征是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "地主土地所有制"
+    },
+    {
+     "key": "B",
+     "text": "族权和政权相结合的封建宗法等级制度"
+    },
+    {
+     "key": "C",
+     "text": "分封制"
+    },
+    {
+     "key": "D",
+     "text": "高度中央集权的君主专制制度"
+    }
+   ],
+   "answerKeys": [
+    "D"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 131,
+   "origNum": 95,
+   "type": "single",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "中国民族资产阶级在社会主义改造时期仍然具有两面性，其表现为（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "进步性和顽固性"
+    },
+    {
+     "key": "B",
+     "text": "革命性和妥协性"
+    },
+    {
+     "key": "C",
+     "text": "剥削工人的一面和接受社会主义改造的一面"
+    },
+    {
+     "key": "D",
+     "text": "主动性和被动性"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 132,
+   "origNum": 96,
+   "type": "single",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "1966—1976 年给党和国家带来了深重灾难的运动是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "“文化大革命”"
+    },
+    {
+     "key": "B",
+     "text": "反右斗争"
+    },
+    {
+     "key": "C",
+     "text": "“大跃进”运动"
+    },
+    {
+     "key": "D",
+     "text": "三大改造运动"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 133,
+   "origNum": 97,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "在中国延续了两千多年的封建帝制覆灭的标志是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "1912 年 1 月 1 日中华民国成立"
+    },
+    {
+     "key": "B",
+     "text": "1912 年2 月12日清帝退位"
+    },
+    {
+     "key": "C",
+     "text": "1911 年 10 月 10 日武昌起义"
+    },
+    {
+     "key": "D",
+     "text": "1912 年 3 月 10 日袁世凯在北京就职"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 134,
+   "origNum": 98,
+   "type": "single",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "2018 年 11 月，首届中国国际进口博览会在（ ）举行。",
+   "options": [
+    {
+     "key": "A",
+     "text": "北京"
+    },
+    {
+     "key": "B",
+     "text": "深圳"
+    },
+    {
+     "key": "C",
+     "text": "上海"
+    },
+    {
+     "key": "D",
+     "text": "广州"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 135,
+   "origNum": 99,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "在俄国十月革命影响下，中国最先由民主主义者转变为共产主义者、率先举起马克思主义旗帜的是 （ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "毛泽东"
+    },
+    {
+     "key": "B",
+     "text": "陈望道"
+    },
+    {
+     "key": "C",
+     "text": "李大钊"
+    },
+    {
+     "key": "D",
+     "text": "陈独秀"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 136,
+   "origNum": 100,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "戊戌维新运动的失败表明，要想推翻帝国主义，封建主义的联合统治，必须用（ ）手段。",
+   "options": [
+    {
+     "key": "A",
+     "text": "改良"
+    },
+    {
+     "key": "B",
+     "text": "自救"
+    },
+    {
+     "key": "C",
+     "text": "革命"
+    },
+    {
+     "key": "D",
+     "text": "妥协"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 137,
+   "origNum": 101,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "近代以来中国人民第一次大规模的反侵略武装斗争是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "太平军重创“洋枪队”"
+    },
+    {
+     "key": "B",
+     "text": "台湾人民与黑旗军抵抗日本侵略"
+    },
+    {
+     "key": "C",
+     "text": "三元里人民抗英"
+    },
+    {
+     "key": "D",
+     "text": "义和团运动"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 138,
+   "origNum": 102,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "最能体现天平天国社会理想的纲领性文件是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "《资政新篇》"
+    },
+    {
+     "key": "B",
+     "text": "《天朝田亩制度》"
+    },
+    {
+     "key": "C",
+     "text": "《明定国是诏》"
+    },
+    {
+     "key": "D",
+     "text": "《三民主义》"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 139,
+   "origNum": 103,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "北洋军阀政府代表的是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "民族资产阶级"
+    },
+    {
+     "key": "B",
+     "text": "大地主和买办资产阶级"
+    },
+    {
+     "key": "C",
+     "text": "小资产阶级知识分子利益"
+    },
+    {
+     "key": "D",
+     "text": "工农利益"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 140,
+   "origNum": 104,
+   "type": "single",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "早期新文化运动的性质是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "资产阶级民主主义思想文化运动"
+    },
+    {
+     "key": "B",
+     "text": "新民主主义思想文化运动"
+    },
+    {
+     "key": "C",
+     "text": "无产阶级思想文化运动"
+    },
+    {
+     "key": "D",
+     "text": "马克思主义思想文化运动"
+    }
+   ],
+   "answerKeys": [
+    "A"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 141,
+   "origNum": 105,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1927 年，蒋介石在上海制造了捕杀共产党员和革命群众的（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "中山舰事件"
+    },
+    {
+     "key": "B",
+     "text": "整理党务案"
+    },
+    {
+     "key": "C",
+     "text": "四一二政变"
+    },
+    {
+     "key": "D",
+     "text": "七一五政变"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 142,
+   "origNum": 106,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "毛泽东思想初步形成的标志是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "实事求是思想路线的提出"
+    },
+    {
+     "key": "B",
+     "text": "农村包围城市、武装夺取政权理论的提出"
+    },
+    {
+     "key": "C",
+     "text": "中共七大确立毛泽东思想为党的指导思想"
+    },
+    {
+     "key": "D",
+     "text": "新民主主义革命理论科学体系的形成"
+    }
+   ],
+   "answerKeys": [
+    "B"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 143,
+   "origNum": 107,
+   "type": "single",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "陈独秀的右倾投降主义和王明“左”倾冒险主义都给中国革命带来严重危害，这两次错误路线产生的根源在于（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "共产国际错误指导"
+    },
+    {
+     "key": "B",
+     "text": "错误领导人排挤毛泽东"
+    },
+    {
+     "key": "C",
+     "text": "中共处于幼年时期，理论思想尚不成熟"
+    },
+    {
+     "key": "D",
+     "text": "国民党分化破坏活动"
+    }
+   ],
+   "answerKeys": [
+    "C"
+   ],
+   "answerBool": null,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 144,
+   "origNum": 1,
+   "type": "tf",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "中国人民政治协商会议第一届全体会议开幕是在 1949 年 10 月 1 日。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 145,
+   "origNum": 2,
+   "type": "tf",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "社会主义改造基本完成以后，我国所要解决的主要矛盾，是人民日益增长的物质文化需要同落后的社会生产之间的矛盾。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 146,
+   "origNum": 3,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1927 年 9 月 9 日，毛泽东等领导的湘赣边界秋收起义爆发。起义军公开打出了“工农革命军”的旗帜。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 147,
+   "origNum": 4,
+   "type": "tf",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "1951 年底至 1952 年初，中国共产党在党政机关工作人员中开展了“三反运动”。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 148,
+   "origNum": 5,
+   "type": "tf",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "改革首先在农村取得突破和成功，是由我国基本国情和当时农村经济发展困境决定的。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 149,
+   "origNum": 6,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "中国一次比较完全意义上的资产阶级民主革命是辛亥革命。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 150,
+   "origNum": 7,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "辛亥革命的失败表明，资产阶级共和国的方案在中国行不通。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 151,
+   "origNum": 8,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "1913 年 3 月被袁世凯杀害的是邹容。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 152,
+   "origNum": 9,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "抗战胜利后，某些民主党派领导人曾鼓吹“中间路线”，其实质是仿效西方民主，建立资产阶级共和国。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 153,
+   "origNum": 10,
+   "type": "tf",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "新中国发展国民经济的第一个五年计划，集中主要力量发展重工业。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 154,
+   "origNum": 11,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "1841 年三元里人民的抗英斗争，是中国近代史上中国人民第一次大规模的反侵略武装斗争，显示了中国人民不甘屈服和敢于斗争的英雄气概。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 155,
+   "origNum": 12,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1949 年 3 月，中国共产党在河北省平山县西柏坡召开的重要会议是中共七届二中全会。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 156,
+   "origNum": 13,
+   "type": "tf",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "新民主主义社会不是一个独立的社会形态。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 157,
+   "origNum": 14,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "中共“一大”确定，党成立以后的中心任务是组织工人阶级，领导工人运动。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 158,
+   "origNum": 15,
+   "type": "tf",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "西藏和平解放标志着全国大陆地区基本解放。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 159,
+   "origNum": 16,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "甲午中日战争时，“致远”舰管带丁汝昌驾舰全速撞向日本主力舰，以身殉国。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 160,
+   "origNum": 17,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "新文化运动的主要阵地是《新青年》杂志和北京大学。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 161,
+   "origNum": 18,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "20 世纪中国的第一次历史性巨变是戊戌变法。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 162,
+   "origNum": 19,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "第一次国共合作的政治基础是新三民主义。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 163,
+   "origNum": 20,
+   "type": "tf",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "“科学发展观”的核心是“又好又快的发展”。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 164,
+   "origNum": 21,
+   "type": "tf",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "坚持中国共产党的领导，是实现中华民族伟大复兴的根本保证。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 165,
+   "origNum": 22,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "一二·九运动标志着中国人民抗日救亡新高潮到来。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 166,
+   "origNum": 23,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "国民党政府和军队在整个抗日战争时期对日作战都是消极的。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 167,
+   "origNum": 24,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "《资政新篇》是最能体现太平天国社会理想和这次农民起义特色的纲领性文件。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 168,
+   "origNum": 25,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "太平天国把信奉上帝的西方人视为“洋兄弟”，说明他们对于西方资本主义侵略者具有理性认识。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 169,
+   "origNum": 26,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "太平天国运动的失败表明单纯的农民战争不可能完成争取民族独立和人民解放的历史任务。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 170,
+   "origNum": 27,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1945 年 8 月 15 日，日本天皇发布诏书宣布投降。9 月 2 日，日本代表在投降书上签字。这一天，也是中国人民抗日战争胜利纪念日。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 171,
+   "origNum": 28,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1928 年 12 月，张作霖宣布东北三省“遵守三民主义，服从国民政府，改易旗帜”。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 172,
+   "origNum": 29,
+   "type": "tf",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "社会主义社会建成后，社会基本矛盾就消失了。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 173,
+   "origNum": 30,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "洋务派兴办洋务新政,是要使中国朝着独立的资本主义方向发展。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 174,
+   "origNum": 31,
+   "type": "tf",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "党的二十大强调，新时代新征程中国共产党的中心任务就是团结带领全国各族人民全面建成社会主义现代化强国、实现第二个百年奋斗目标，以中国式现代化全面推进中华民族伟大复兴。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 175,
+   "origNum": 32,
+   "type": "tf",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "1949 年 10 月 2 日，第一个照会中国政府，与中华人民共和国建立外交关系的是朝鲜。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 176,
+   "origNum": 33,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "大革命失败后建立起来的国民党政权是一个资产阶级性质的政权。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 177,
+   "origNum": 34,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "《法俄革命之比较观》表明李大钊已经成为中国的第一个马克思主义者。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 178,
+   "origNum": 35,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1929 年 12 月召开的红四军第九次代表大会（古田会议），确立了思想建党、政治建军的原则。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 179,
+   "origNum": 36,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "中国历史上第一部具有资产阶级共和国宪法性质的法典是《中华民国约法》。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 180,
+   "origNum": 37,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1920 年，李大钊建立了第一个中国共产党早期组织。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 181,
+   "origNum": 38,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "魏源提出了“师夷长技以制夷”的思想，主张学习外国先进的军事和科学技术，以期富国强兵，抵御外国侵略。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 182,
+   "origNum": 39,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "1640 年的英国资产阶级革命标志着世界历史开始进入资本主义时代。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 183,
+   "origNum": 40,
+   "type": "tf",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "《中华人民共和国民法典》是新中国成立以来第一部以法典命名的法律。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 184,
+   "origNum": 41,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "党在过渡时期的总路线提出的主要任务是解决所有制问题。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 185,
+   "origNum": 42,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "戊戌维新运动是一次具有广泛群众基础的改良运动。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 186,
+   "origNum": 43,
+   "type": "tf",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "社会主义改造基本完成以后，我国所要解决的主要矛盾，是人民对美好生活的向往同落后的社会生产之间的矛盾。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 187,
+   "origNum": 44,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "中国近代最早的带有资本主义色彩的社会方案是《资政新篇》。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 188,
+   "origNum": 45,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1927 年召开的八七会议，开始确立以毛泽东为代表的马克思主义的正确路线在中共中央的领导地位。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 189,
+   "origNum": 46,
+   "type": "tf",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "构建社会主义和谐社会，必须坚持以人为本，始终把最广大人民的根本利益作为党和国家一切工作的出发点和落脚点。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 190,
+   "origNum": 47,
+   "type": "tf",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "中国共产党必须始终代表中国先进生产力的发展要求，代表中国先进文化的前进方向，代表中国最广大人民的根本利益。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 191,
+   "origNum": 48,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "甲午中日战争以后，中国人民开始睁眼看世界了。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 192,
+   "origNum": 49,
+   "type": "tf",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "国有经济对经济发展起主导作用，主要体现在控制力上。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 193,
+   "origNum": 50,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1927 年大革命失败后，国民党代表的是工人、农民、城市小资产阶级和民族资产阶级的革命联盟。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 194,
+   "origNum": 51,
+   "type": "tf",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "中共十三大确定我国经济体制改革的目标是建立社会主义市场经济体制。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 195,
+   "origNum": 52,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "西方殖民主义势力扩张，并不是为了使其他国家成为独立的资本主义国家，而是为了把它们纳入资本主义的世界体系，成为殖民地、半殖民地，成为自己在经济上、政治上、文化上的附庸。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 196,
+   "origNum": 53,
+   "type": "tf",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "“三讲”教育的开展，向各级领导干部提出了“讲学习、讲政治、讲经济”的要求。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 197,
+   "origNum": 54,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "1904 年，孙中山指出只有推翻清政府，建立“中华民国”，才能真正解决中国问题的文章是《中国问题的真解决》。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 198,
+   "origNum": 55,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "中法战争最终以“中国不败而败，法国不胜而胜”而告结束。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 199,
+   "origNum": 56,
+   "type": "tf",
+   "topic": "社会主义革命与建设 (1949–1978)",
+   "question": "中国的民族资产阶级在社会主义革命阶段仍然具有两面性。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 200,
+   "origNum": 57,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "抗日战争时期土地革命的政策是没收一切地主土地。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 201,
+   "origNum": 58,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "1945 年 10 月，国共两党通过重庆谈判签署的文件是《政府与中共代表会谈纪要》。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 202,
+   "origNum": 59,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "从组织上确立党对军队的领导，开启建设无产阶级领导的新型人民军队的是毛泽东领导进行的著名的三湾改编。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 203,
+   "origNum": 60,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "第三条道路的破产根本原因是蒋介石的专制统治造成的。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 204,
+   "origNum": 61,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "《星星之火，可以燎原》深刻论证了红色政权能够长期存在并发展的主客观原因，提出了工农武装割据的思想。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 205,
+   "origNum": 62,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "抗日战争时期，与国民党实行的片面抗战路线不同，中国共产党一开始就主张实行全面抗战的路线。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 206,
+   "origNum": 63,
+   "type": "tf",
+   "topic": "新民主主义革命 (1919–1949)",
+   "question": "近代以来中国第一次取得反侵略完全胜利的民族战争是抗日战争。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 207,
+   "origNum": 64,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "近代以后随着资本主义的入侵，中国社会的主要矛盾变成了帝国主义和中华民族的矛盾、封建主义和人民大众的矛盾。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 208,
+   "origNum": 65,
+   "type": "tf",
+   "topic": "改革开放与新时代 (1978–至今)",
+   "question": "党的十八大把科学发展观确立为党的指导思想并载入党章。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 209,
+   "origNum": 66,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "1894 年，孙中山在美国的檀香山创立了中国第一个革命团体是兴中会。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 210,
+   "origNum": 67,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "南洋舰队全军覆没，标志着洋务运动的破产。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": false,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  },
+  {
+   "id": 211,
+   "origNum": 68,
+   "type": "tf",
+   "topic": "旧民主主义革命 (1840–1919)",
+   "question": "洋务运动的失败表明地主阶级企图在维持封建制度的前提下，学习西方技术求强求富，是一条走不通的路。",
+   "options": [],
+   "answerKeys": [],
+   "answerBool": true,
+   "answerText": null,
+   "fillAnswers": [],
+   "explanation": null,
+   "keypoints": [],
+   "questionImages": [],
+   "answerImages": [],
+   "explanationImages": []
+  }
+ ]
+}

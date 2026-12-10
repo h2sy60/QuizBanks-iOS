@@ -1,0 +1,7 @@
+build/
+Payload/
+*.ipa
+.DS_Store
+xcuserdata/
+*.xcuserstate
+QuizBanks/Assets.xcassets/AppIcon.appiconset/*.png
