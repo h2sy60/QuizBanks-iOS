@@ -33,7 +33,7 @@ struct MoreView: View {
                     } label: { Label("导入题库格式说明", systemImage: "doc.text") }
                 }
                 Section {
-                    Text("题海拾光 1.0.0 · 题库与图片全部内置，零在线。进度按题库独立保存在本机。")
+                    Text("题海拾光 1.1.0 · 题库与图片全部内置，零在线。进度按题库独立保存在本机。")
                         .font(.caption).foregroundStyle(.secondary)
                 }
             }

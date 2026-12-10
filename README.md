@@ -84,7 +84,7 @@ Liquid Glass 只用于导航与控件层（Tab 栏、工具栏、玻璃按钮）
 
 - 本地：Xcode 26 打开 `QuizBanks.xcodeproj`，先运行 `python3 scripts/make_icon.py`
   生成 App 图标，再构建 `QuizBanks` target（iOS 26，Swift 6 严格并发，
-  bundle id `com.h2sy60.quizbanks`，显示名「题海拾光」，版本 1.0.0 build 1）。
+  bundle id `com.h2sy60.quizbanks`，显示名「题海拾光」，版本 1.1.0 build 2）。
 - CI：`.github/workflows/ios-unsigned-ipa.yml` 在 macos-26 / Xcode 26 上校验数据、
   生成图标、构建未签名 IPA，校验 bundle id / 显示名 / 版本 / 题库 JSON 后上传
   artifact，并删除旧 workflow runs。
